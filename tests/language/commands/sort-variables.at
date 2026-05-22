@@ -104,3 +104,22 @@ AT_CHECK([pspp -O format=csv sort-variables.sps], [1], [dnl
       |                           ^~"
 ])
 AT_CLEANUP
+
+# Test for a bug where pspp would crash when variables with different widths
+# were swapped during sorting (bug #68381)
+AT_SETUP([SORT VARIABLES mixed widths])
+AT_DATA([sort-variables.sps], [dnl
+DATA LIST LIST NOTABLE /c(f1.0) a(a10).
+BEGIN DATA
+1 "test"
+END DATA.
+
+SORT VARIABLES BY NAME.
+LIST.
+])
+AT_CHECK([pspp -O format=csv sort-variables.sps], [0], [dnl
+Table: Data List
+a,c
+test,1
+])
+AT_CLEANUP

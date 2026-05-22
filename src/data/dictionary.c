@@ -983,6 +983,7 @@ dict_reorder_vars (struct dictionary *d,
 
   hmap_clear (&d->name_map);
   reindex_vars (d, 0, d->n_vars, false);
+  invalidate_proto (d);
 }
 
 /* Changes the name of variable V that is currently in dictionary D to
