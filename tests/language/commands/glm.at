@@ -568,3 +568,28 @@ AT_CHECK([pspp -O format=csv glm.sps], [1], [dnl
       |                     ^~~~~~"
 ])
 AT_CLEANUP
+
+AT_SETUP([GLM - Type I sums of squares with an empty cell])
+dnl Cell a=2, b=2 is empty.  The expected values are from IBM SPSS Statistics
+dnl 32 (Type I, DESIGN=a b a*b); R's anova(lm(y ~ a * b)) gives the same
+dnl sums of squares, F values and p values (error df 4, model rank 5).
+dnl PSPP 2.1.3 counts the empty cell in the model: model df 5 instead of 4,
+dnl a*b df 2 instead of 1, error df 3 instead of 4.  The Intercept row
+dnl is not printed by PSPP and so not checked.
+AT_XFAIL_IF([true])
+AT_DATA([glm-empty-1.sps], [dnl
+SET FORMAT=F10.3.
+DATA LIST FREE /a b y.
+BEGIN DATA.
+1 1 3 1 1 4 1 2 6 1 2 7 2 1 5 2 1 6 3 1 8 3 2 9 3 2 10
+END DATA.
+GLM y BY a b /METHOD=SSTYPE(1) /DESIGN=a b a*b.
+])
+AT_CHECK([pspp -O format=csv glm-empty-1.sps | grep -E '^(Corrected Model|a,|b,|a .* b,|Error|Corrected Total)'], [0], [dnl
+Corrected Model,40.222,4,10.056,20.111,.007
+a,29.722,2,14.861,29.722,.004
+b,9.600,1,9.600,19.200,.012
+a × b,.900,1,.900,1.800,.251
+Error,2.000,4,.500,,
+Corrected Total,42.222,8,,,
+])
