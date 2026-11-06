@@ -1648,3 +1648,30 @@ a,Mean,,7.20,1.25
 ])
 
 AT_CLEANUP
+
+AT_SETUP([EXAMINE - Shapiro-Wilk with 3 to 6 cases per group])
+dnl Shapiro-Wilk W and its significance for groups of 3, 4, 5 and 6 cases.
+dnl The expected values are from IBM SPSS Statistics 32; R's shapiro.test()
+dnl gives exactly the same (W .8709677 p .2982759, W .8604910 p .2619753,
+dnl W .9017258 p .4194972, W .8637064 p .2022492).
+dnl PSPP 2.1.3 gives .861/.271 for n=3, 8481472187/NaN for n=4 and NaN for
+dnl n=5.  Only the Shapiro-Wilk columns are checked.
+AT_XFAIL_IF([true])
+AT_DATA([examine-sw.sps], [dnl
+SET FORMAT=F10.3.
+DATA LIST FREE /g x.
+BEGIN DATA.
+1 1 1 2 1 7 2 1 2 2 2 7 2 8 3 1 3 2 3 3 3 7 3 9
+4 2 4 3 4 4 4 8 4 8 4 9
+END DATA.
+EXAMINE x BY g /PLOT=NPPLOT /STATISTICS=DESCRIPTIVES.
+])
+AT_CHECK([pspp -O format=csv examine-sw.sps | awk '/Tests of Normality/ {n++} n == 2'], [0], [dnl
+Table: Tests of Normality
+,g,Shapiro-Wilk,,
+,,Statistic,df,Sig.
+x,1.000,.871,3,.298
+,2.000,.860,4,.262
+,3.000,.902,5,.419
+,4.000,.864,6,.202
+])
