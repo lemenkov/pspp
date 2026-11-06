@@ -1675,3 +1675,33 @@ x,1.000,.871,3,.298
 ,3.000,.902,5,.419
 ,4.000,.864,6,.202
 ])
+AT_CLEANUP
+AT_SETUP([EXAMINE - Tukey's hinges with fractional weights])
+dnl Tukey's hinges of a weighted sample.  The expected values are from IBM
+dnl SPSS Statistics 32 (SPSS 32 only; R has no weighted Tukey hinges).  The
+dnl hinges are the same with WAVERAGE.  With integer weights the hinges are
+dnl 2, 3.5 and 4.  Only the Tukey line is checked, not the weighted
+dnl percentiles.
+dnl PSPP 2.1.3 gave 0, 2.75 and 0 here.
+AT_DATA([tukey-w.sps], [dnl
+DATA LIST FREE /x w.
+BEGIN DATA.
+1 0.5 2 1.5 3 1 4 2.25 5 0.25
+END DATA.
+WEIGHT BY w.
+EXAMINE x /PLOT=NONE /STATISTICS=NONE /PERCENTILES(25,50,75)=HAVERAGE.
+])
+AT_CHECK([pspp -O format=csv tukey-w.sps | grep Tukey], [0], [dnl
+,Tukey's Hinges,2.00,2.88,4.00
+])
+AT_DATA([tukey-i.sps], [dnl
+DATA LIST FREE /x w.
+BEGIN DATA.
+1 1 2 2 3 1 4 3 5 1
+END DATA.
+WEIGHT BY w.
+EXAMINE x /PLOT=NONE /STATISTICS=NONE /PERCENTILES(25,50,75)=HAVERAGE.
+])
+AT_CHECK([pspp -O format=csv tukey-i.sps | grep Tukey], [0], [dnl
+,Tukey's Hinges,2.00,3.50,4.00
+])
