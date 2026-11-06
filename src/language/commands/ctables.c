@@ -2847,7 +2847,7 @@ ctables_summary_value (struct ctables_area *areas[N_CTATS],
           s->writer = NULL;
 
           struct percentile *ptile = percentile_create (
-            ss->function == CTSF_PTILE ? ss->percentile / 100.0 : 0.5, s->ovalid, PC_HAVERAGE);
+            ss->function == CTSF_PTILE ? ss->percentile / 100.0 : 0.5, s->ovalid, PC_AEMPIRICAL);
           struct order_stats *os = &ptile->parent;
           order_stats_accumulate_idx (&os, 1, reader, 1, 0);
           s->ovalue = percentile_calculate (ptile);
