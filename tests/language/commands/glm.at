@@ -593,3 +593,29 @@ a × b,.900,1,.900,1.800,.251
 Error,2.000,4,.500,,
 Corrected Total,42.222,8,,,
 ])
+AT_CLEANUP
+AT_SETUP([GLM - Type III sums of squares with an empty cell])
+dnl Cell a=2, b=2 is empty.  The expected values are from IBM SPSS Statistics
+dnl 32 (Type III, DESIGN=a b a*b).  Type III sums of squares are not unique
+dnl with empty cells: R's drop1() with sum contrasts gives a 22.5 and b 0 with
+dnl 0 df.  At least the error df (4) and the a*b line agree in SPSS and R.
+dnl PSPP 2.1.3 gives model df 5, a*b df 2, error df 3 and b = -3.55E-015.
+dnl The Intercept row is not printed by PSPP and so not checked.
+AT_XFAIL_IF([true])
+AT_DATA([glm-empty-3.sps], [dnl
+SET FORMAT=F10.3.
+DATA LIST FREE /a b y.
+BEGIN DATA.
+1 1 3 1 1 4 1 2 6 1 2 7 2 1 5 2 1 6 3 1 8 3 2 9 3 2 10
+END DATA.
+GLM y BY a b /METHOD=SSTYPE(3) /DESIGN=a b a*b.
+])
+AT_CHECK([pspp -O format=csv glm-empty-3.sps | grep -E '^(Corrected Model|a,|b,|a .* b,|Error|Corrected Total)'], [0], [dnl
+Corrected Model,40.222,4,10.056,20.111,.007
+a,22.794,2,11.397,22.794,.007
+b,8.100,1,8.100,16.200,.016
+a × b,.900,1,.900,1.800,.251
+Error,2.000,4,.500,,
+Corrected Total,42.222,8,,,
+])
+AT_CLEANUP
