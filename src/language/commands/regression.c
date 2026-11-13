@@ -596,7 +596,10 @@ run_regression_get_models (const struct regression *cmd,
   struct covariance *cov;
   struct casereader *reader;
 
-  if (cmd->stats & STATS_TOL)
+  /* Tolerance needs a sub-regression of each independent variable on the
+     others.  With a single independent variable there are no others, and the
+     tolerance is 1 by definition (see reg_stats_coeff()). */
+  if (cmd->stats & STATS_TOL && cmd->n_vars > 1)
     for (size_t i = 0; i < cmd->n_vars; i++)
       {
         struct regression subreg = {
@@ -907,8 +910,12 @@ reg_stats_coeff (const struct regression *cmd, const struct linreg *c,
       if (cmd->stats & STATS_TOL)
         {
           {
-            struct linreg *m = mc[j].models[0];
-            double rsq = linreg_ssreg (m) / linreg_sst (m);
+            double rsq = 0.0;
+            if (mc[j].models)
+              {
+                struct linreg *m = mc[j].models[0];
+                rsq = linreg_ssreg (m) / linreg_sst (m);
+              }
             pivot_table_put2 (table, col++, var_idx, pivot_value_new_number (1.0 - rsq));
             pivot_table_put2 (table, col++, var_idx, pivot_value_new_number (1.0 / (1.0 - rsq)));
           }

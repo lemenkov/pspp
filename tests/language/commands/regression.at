@@ -2499,6 +2499,28 @@ motivation_x2,.453,.125,.499,3.636,.001,.552,1.812
 
 AT_CLEANUP
 
+dnl Tests for a bug where tolerance with a single independent variable
+dnl read past the end of an array.
+AT_SETUP([REGRESSION tolerance with one independent variable])
+AT_DATA([regression.sps], [dnl
+DATA LIST LIST NOTABLE /x y.
+BEGIN DATA.
+1 2
+2 3
+3 5
+4 6
+END DATA.
+REGRESSION /VARIABLES=x /DEPENDENT=y /STATISTICS=COEFF TOL.
+])
+AT_CHECK([pspp -O format=csv regression.sps], [0], [dnl
+Table: Coefficients (y)
+,Unstandardized Coefficients,,Standardized Coefficients,t,Sig.,Collinearity Statistics,
+,B,Std. Error,Beta,,,Tolerance,VIF
+(Constant),.50,.39,,1.29,.326,,
+x,1.40,.14,.99,9.90,.010,1.00,1.00
+])
+AT_CLEANUP
+
 AT_SETUP([REGRESSION syntax errors])
 AT_DATA([regression.sps], [dnl
 DATA LIST LIST NOTABLE /x y z.
