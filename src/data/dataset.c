@@ -221,6 +221,8 @@ dataset_clear (struct dataset *ds)
 {
   assert (ds->proc_state == PROC_COMMITTED);
 
+  proc_cancel_all_transformations (ds);
+
   dict_clear (ds->dict);
   fh_set_default_handle (NULL);
 
@@ -228,8 +230,6 @@ dataset_clear (struct dataset *ds)
 
   casereader_destroy (ds->source);
   ds->source = NULL;
-
-  proc_cancel_all_transformations (ds);
 }
 
 const char *
