@@ -443,6 +443,7 @@ proc_execute (struct dataset *ds)
     {
       ds->n_lag = 0;
       ds->discard_output = false;
+      proc_cancel_temporary_transformations (ds);
       dict_set_case_limit (ds->dict, 0);
       dict_clear_vectors (ds->dict);
       return true;

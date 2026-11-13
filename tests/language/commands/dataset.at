@@ -332,6 +332,26 @@ y,1,2-4,F3.0
 
 AT_CLEANUP
 
+dnl Tests for an assertion failure in DATASET COPY when TEMPORARY is in
+dnl effect and no transformations are pending.
+AT_SETUP([DATASET COPY after TEMPORARY])
+AT_DATA([dataset.sps], [dnl
+DATA LIST LIST NOTABLE /d.
+BEGIN DATA.
+1
+END DATA.
+TEMPORARY.
+DATASET COPY x.
+DATASET ACTIVATE x.
+LIST.
+])
+AT_CHECK([pspp -O format=csv dataset.sps], [0], [dnl
+Table: Data List
+d
+1.00
+])
+AT_CLEANUP
+
 AT_SETUP([DATASET syntax errors])
 AT_DATA([dataset.sps], [dnl
 DATASET NAME **.
