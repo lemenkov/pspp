@@ -296,7 +296,7 @@ int
 cmd_reread (struct lexer *lexer, struct dataset *ds)
 {
   char *encoding = NULL;
-  struct file_handle *fh = fh_get_default_handle ();
+  struct file_handle *fh = fh_ref (fh_get_default_handle ());
   struct expression *e = NULL;
   while (lex_token (lexer) != T_ENDCMD)
     {
@@ -352,6 +352,7 @@ cmd_reread (struct lexer *lexer, struct dataset *ds)
   return CMD_SUCCESS;
 
 error:
+  fh_unref (fh);
   expr_free (e);
   free (encoding);
   return CMD_CASCADING_FAILURE;

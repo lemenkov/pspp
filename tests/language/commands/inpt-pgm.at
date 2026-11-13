@@ -438,3 +438,20 @@ AT_CHECK([pspp --testing-mode -O format=csv insert.sps], [1], [dnl
       |        ^~"
 ])
 AT_CLEANUP
+
+dnl Tests for a bug where REREAD without FILE dropped a reference to the
+dnl default file handle that it did not own.
+AT_SETUP([REREAD without FILE])
+AT_DATA([data.txt], [dnl
+1
+])
+AT_DATA([reread.sps], [dnl
+INPUT PROGRAM.
+DATA LIST FILE='data.txt' NOTABLE /x 1.
+REREAD.
+REREAD.
+DATA LIST FILE='data.txt' NOTABLE /y 1.
+END INPUT PROGRAM.
+])
+AT_CHECK([pspp -O format=csv reread.sps])
+AT_CLEANUP
