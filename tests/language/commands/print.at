@@ -307,6 +307,18 @@ ls -l foo.out foo2.out
 AT_CHECK([test -c foo.out])
 AT_CLEANUP
 
+dnl Tests for a crash when the output file is a directory, which cannot
+dnl be opened for writing.
+AT_SETUP([PRINT to directory])
+AT_DATA([print.sps], [dnl
+DATA LIST LIST NOTABLE /x.
+PRINT OUTFILE='.' /x.
+])
+dnl Ignore the output because the error string can vary from one
+dnl system to another, but PSPP should not crash.
+AT_CHECK([pspp -O format=csv print.sps], [1], [ignore])
+AT_CLEANUP
+
 AT_SETUP([PRINT with special line ends])
 AT_DATA([print.sps], [dnl
 FILE HANDLE lf   /NAME='lf.txt'   /ENDS=LF.

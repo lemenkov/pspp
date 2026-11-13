@@ -201,6 +201,8 @@ replace_file_start (const struct file_handle *fh, const char *mode,
   int fd;
   int saved_errno = errno;
 
+  *fp = NULL;
+
   const char *file_name = fh_get_file_name (fh);
 
   TCHAR * Tfile_name = convert_to_filename_encoding (file_name, strlen (file_name), fh_get_file_name_encoding (fh));
