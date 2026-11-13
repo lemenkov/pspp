@@ -448,6 +448,52 @@ age,gender,Rm,Rf
 ])
 AT_CLEANUP
 
+dnl RANK used to store the case number in the first variable created
+dnl after TEMPORARY.  A string variable there failed an assertion, and
+dnl a numeric one silently got the case numbers.
+AT_SETUP([RANK and TEMPORARY with new variable])
+AT_DATA([rank1.sps], [dnl
+DATA LIST LIST NOTABLE /n.
+BEGIN DATA.
+3
+1
+2
+END DATA.
+TEMPORARY.
+STRING s (A1).
+RANK n.
+])
+AT_CHECK([pspp -O format=csv rank1.sps], [0], [dnl
+Table: Variables Created by RANK
+Existing Variable,New Variable,Function
+n,Rn,RANK
+])
+AT_DATA([rank2.sps], [dnl
+DATA LIST LIST NOTABLE /n.
+BEGIN DATA.
+3
+1
+2
+END DATA.
+TEMPORARY.
+NUMERIC a.
+RANK n a.
+LIST.
+])
+AT_CHECK([pspp -O format=csv rank2.sps], [0], [dnl
+Table: Variables Created by RANK
+Existing Variable,New Variable,Function
+n,Rn,RANK
+a,Ra,RANK
+
+Table: Data List
+n,Rn,Ra
+3.00,3.000,.   @&t@
+1.00,1.000,.   @&t@
+2.00,2.000,.   @&t@
+])
+AT_CLEANUP
+
 AT_SETUP([RANK variable name fallback])
 AT_DATA([rank.sps], [dnl
 DATA LIST LIST NOTABLE /foo * rfoo * ran003 *.

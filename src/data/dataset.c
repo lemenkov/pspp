@@ -876,6 +876,16 @@ add_permanent_ordering_transformation (struct dataset *ds)
   if (ds->permanent_dict)
     {
       order_var = dict_create_var_assert (ds->dict, "$ORDER", 0);
+
+      /* proc_casereader_read() stores the case number through ds->order_var,
+         which belongs to the permanent dictionary, into cases laid out
+         according to the temporary dictionary.  Variables added after
+         TEMPORARY follow the permanent variables in the temporary dictionary,
+         so move the temporary $ORDER to the same position as the permanent
+         one. */
+      dict_reorder_var (ds->dict, order_var,
+                        var_get_dict_index (ds->order_var));
+
       static const struct trns_class trns_class = {
         .name = "ordering",
         .execute = store_case_num

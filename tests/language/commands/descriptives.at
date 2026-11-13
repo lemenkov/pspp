@@ -484,6 +484,38 @@ x,y,Zx,Zy,Zz
 ])
 AT_CLEANUP
 
+AT_SETUP([DESCRIPTIVES -- Z scores with TEMPORARY (3)])
+AT_DATA([descriptives.sps], [dnl
+DATA LIST LIST NOTABLE /n.
+BEGIN DATA.
+3
+1
+2
+END DATA.
+TEMPORARY.
+STRING s (A1).
+DESCRIPTIVES n /SAVE.
+LIST.
+])
+AT_CHECK([pspp -O format=csv descriptives.sps], [0], [dnl
+Table: Mapping of Variables to Z-scores
+Source,Target
+n,Zn
+
+Table: Descriptive Statistics
+,N,Mean,Std Dev,Minimum,Maximum
+n,3,2.0000,1.00000,1.00,3.00
+Valid N (listwise),3,,,,
+Missing N (listwise),0,,,,
+
+Table: Data List
+n,Zn
+3.00,1.00
+1.00,-1.00
+2.00,.00
+])
+AT_CLEANUP
+
 dnl This test was supplied by Mindaugus as part of the report for bug #42012.
 AT_SETUP([DESCRIPTIVES -- Z scores with FILTER])
 AT_DATA([descriptives.sps], [dnl
