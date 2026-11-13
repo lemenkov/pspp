@@ -596,7 +596,16 @@ proc_casereader_read (struct casereader *reader UNUSED, void *ds_)
         {
           if (ds->order_var)
             *case_num_rw (c, ds->order_var) = case_nr;
-          casewriter_write (ds->sink, case_ref (c));
+
+          /* With TEMPORARY in effect, C is laid out according to the
+             temporary dictionary, which may have more variables than the
+             permanent one.  Drop them, so that they do not end up in the
+             cases of the new active dataset. */
+          struct ccase *out = case_ref (c);
+          if (ds->permanent_dict != ds->dict)
+            out = case_unshare_and_resize (
+              out, dict_get_proto (ds->permanent_dict));
+          casewriter_write (ds->sink, out);
         }
 
       /* Execute temporary transformations. */

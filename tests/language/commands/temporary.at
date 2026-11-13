@@ -80,3 +80,30 @@ a,b,c,d,e
 1.00,2.00,3.00,4.00,5.00
 ])
 AT_CLEANUP
+
+dnl Tests for a bug where values of variables created after TEMPORARY
+dnl stayed in the cases of the active dataset, so that the second LIST
+dnl failed an assertion.
+AT_SETUP([TEMPORARY variables do not persist])
+AT_DATA([temporary.sps], [dnl
+DATA LIST LIST NOTABLE /n.
+BEGIN DATA.
+1
+END DATA.
+TEMPORARY.
+STRING s (A8).
+COMPUTE s = 'abc'.
+LIST.
+COMPUTE z = 7.
+LIST.
+])
+AT_CHECK([pspp -O format=csv temporary.sps], [0], [dnl
+Table: Data List
+n,s
+1.00,abc
+
+Table: Data List
+n,z
+1.00,7.00
+])
+AT_CLEANUP
