@@ -254,7 +254,6 @@ jonckheere_terpstra_execute (const struct dataset *ds,
     struct jt jt;
     double variance;
     int g0;
-    double nn = 0;
     int i;
     double sums[3] = {0,0,0};
     double e_sum[3] = {0,0,0};
@@ -314,7 +313,6 @@ jonckheere_terpstra_execute (const struct dataset *ds,
             double uu = u (&grp[g0], &grp[g1]);
             jt.obs += uu;
           }
-        nn += pow2 (grp[g0].cc) * (2 * grp[g0].cc + 3);
 
         for (i = 0; i < 3; ++i)
           sums[i] += mff[i] (grp[g0].cc);

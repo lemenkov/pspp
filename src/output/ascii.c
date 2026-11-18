@@ -557,7 +557,7 @@ ascii_output_table_item (struct ascii_driver *a,
     {
       struct render_pager *p = render_pager_create (&a->params, item->table,
                                                     layer_indexes);
-      for (int i = 0; render_pager_has_next (p); i++)
+      while (render_pager_has_next (p))
         {
           if (a->n_objects++)
             putc ('\n', a->file);

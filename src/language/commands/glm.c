@@ -685,12 +685,10 @@ output_glm (const struct glm_spec *cmd, const struct glm_workspace *ws)
         }
     }
 
-  double ssq_effects = 0.0;
   for (int f = 0; f < cmd->n_interactions; ++f)
     {
       double df = categoricals_df (ws->cats, f);
       double ssq = gsl_vector_get (ws->ssq, f + 1);
-      ssq_effects += ssq;
       if (!cmd->intercept)
         {
           df++;

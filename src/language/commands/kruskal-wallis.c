@@ -151,8 +151,6 @@ kruskal_wallis_execute (const struct dataset *ds,
   const struct caseproto *proto ;
   size_t rank_idx ;
 
-  int total_n_groups = 0.0;
-
   struct kw *kw = XCALLOC (nst->n_vars,  struct kw);
 
   /* If the independent variable is missing, then we ignore the case */
@@ -227,8 +225,6 @@ kruskal_wallis_execute (const struct dataset *ds,
           {
             kw[i].h += pow2 (mre->sum_of_ranks) / mre->n;
             n += mre->n;
-
-            total_n_groups ++;
           }
         kw[i].h *= 12 / (n * (n + 1));
         kw[i].h -= 3 * (n + 1) ;

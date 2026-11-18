@@ -1277,14 +1277,11 @@ output_categories (const struct lr_spec *cmd, const struct lr_result *res)
   pivot_table_set_weight_var (table, dict_get_weight (cmd->dict));
 
   int max_df = 0;
-  int total_cats = 0;
   for (int i = 0; i < cmd->n_cat_predictors; ++i)
     {
-      size_t n = categoricals_n_count (res->cats, i);
       size_t df = categoricals_df (res->cats, i);
       if (max_df < df)
         max_df = df;
-      total_cats += n;
     }
 
   struct pivot_dimension *codings = pivot_dimension_create (
@@ -1301,7 +1298,6 @@ output_categories (const struct lr_spec *cmd, const struct lr_result *res)
   struct pivot_dimension *categories = pivot_dimension_create (
     table, PIVOT_AXIS_ROW, N_("Categories"));
 
-  int cumulative_df = 0;
   for (int v = 0; v < cmd->n_cat_predictors; ++v)
     {
       int cat;
@@ -1339,7 +1335,6 @@ output_categories (const struct lr_spec *cmd, const struct lr_result *res)
             pivot_table_put2 (table, x + 1, cat_idx,
                               pivot_value_new_number (cat == x));
         }
-      cumulative_df += df;
     }
 
   pivot_table_submit (table);
