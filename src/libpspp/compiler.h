@@ -101,5 +101,12 @@
 #define OPTIMIZE(LEVEL)
 #endif
 
+/* This attribute on a variable indicates that, although it is a char array, it
+   is not a null-terminated string. */
+#if __GNUC__ >= 15
+#define NONSTRING ATTRIBUTE ((nonstring))
+#else
+#define NONSTRING
+#endif
 
 #endif /* compiler.h */

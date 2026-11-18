@@ -53,7 +53,7 @@
 
 /* portable_to_local[PORTABLE] translates the given portable
    character into the local character set. */
-static const char portable_to_local[256] =
+static const char portable_to_local[256] NONSTRING =
   {
     "                                                                "
     "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz ."

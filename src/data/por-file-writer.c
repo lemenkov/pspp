@@ -241,7 +241,7 @@ write_string (struct pfm_writer *w, const char *s)
 static void
 write_header (struct pfm_writer *w)
 {
-  static const char spss2ascii[256] =
+  static const char spss2ascii[256] NONSTRING =
     {
       "0000000000000000000000000000000000000000000000000000000000000000"
       "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz ."

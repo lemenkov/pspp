@@ -498,7 +498,7 @@ pcp_file_casereader_destroy (struct casereader *reader UNUSED, void *r_)
 static int
 pcp_detect (FILE *file)
 {
-  static const char signature[4] = "SPSS";
+  static const char signature[4] NONSTRING = "SPSS";
   char buf[sizeof signature];
 
   if (fseek (file, 0x104, SEEK_SET))
