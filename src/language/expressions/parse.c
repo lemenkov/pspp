@@ -1146,7 +1146,7 @@ lookup_function (const char *token,
 }
 
 static int
-extract_min_valid (const char *s)
+extract_min_valid (char *s)
 {
   char *p = strrchr (s, '.');
   if (p == NULL
@@ -1325,16 +1325,19 @@ parse_function (struct lexer *lexer, struct expression *e)
   struct string func_name;
   ds_init_substring (&func_name, lex_tokss (lexer));
 
-  int min_valid = extract_min_valid (lex_tokcstr (lexer));
+  char *s = xstrdup (lex_tokcstr (lexer));
+  int min_valid = extract_min_valid (s);
 
   const struct operation *first, *last;
-  if (!lookup_function (lex_tokcstr (lexer), &first, &last))
+  if (!lookup_function (s, &first, &last))
     {
       lex_error (lexer, _("No function or vector named %s."),
                  lex_tokcstr (lexer));
+      free (s);
       ds_destroy (&func_name);
       return NULL;
-    }
+  }
+  free (s);
 
   int func_start_ofs = lex_ofs (lexer);
   lex_get (lexer);
