@@ -326,6 +326,7 @@ generate_cell (const struct means *means,
     }
   assert (idx == n_vars);
 
+  assert (cell->n_children < SIZE_MAX / sizeof *cell->children);
   cell->children = xcalloc (cell->n_children, sizeof *cell->children);
   for (int i = 0; i < cell->n_children; ++i)
     {
