@@ -33,7 +33,6 @@ DEF_CMD (S_ANY, 0, "INCLUDE", N_("Include"), cmd_include)
 DEF_CMD (S_ANY, 0, "INSERT", N_("Insert"), cmd_insert)
 DEF_CMD (S_ANY, 0, "N OF CASES", N_("N of Cases"), cmd_n_of_cases)
 DEF_CMD (S_ANY, F_ABBREV, "N", N_("N"), cmd_n_of_cases)
-DEF_CMD (S_ANY, 0, "NEW FILE", N_("New File"), cmd_new_file)
 DEF_CMD (S_ANY, 0, "OUTPUT MODIFY", N_("Output Modify"), cmd_output_modify)
 DEF_CMD (S_ANY, 0, "PERMISSIONS", N_("Permissions"), cmd_permissions)
 DEF_CMD (S_ANY, 0, "PRESERVE", N_("Preserve"), cmd_preserve)
@@ -45,6 +44,9 @@ DEF_CMD (S_ANY, 0, "SHOW", N_("Show"), cmd_show)
 DEF_CMD (S_ANY, 0, "SUBTITLE", N_("Subtitle"), cmd_subtitle)
 DEF_CMD (S_ANY, 0, "SYSFILE INFO", N_("Sysfile Info"), cmd_sysfile_info)
 DEF_CMD (S_ANY, 0, "TITLE", N_("Title"), cmd_title)
+
+/* Commands that are valid anywhere except inside LOOP or DO IF. */
+DEF_CMD (S_ANY & ~S_NESTED_ANY, 0, "NEW FILE", N_("New File"), cmd_new_file)
 
 /* Commands that define (or replace) the active dataset. */
 DEF_CMD (S_INITIAL | S_DATA, 0, "ADD FILES", N_("Add Files"), cmd_add_files)

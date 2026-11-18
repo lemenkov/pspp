@@ -380,7 +380,6 @@ AT_DATA([xloop.sps], [dnl
 DATA LIST FREE / a.
 LOOP b
 BEGINefghi jk
-NEW FILE.
 VALUE LABELS p.
 ])
 
@@ -389,11 +388,40 @@ AT_CHECK([pspp -O format=csv xloop.sps],[1],
     3 | BEGINefghi jk
       | ^~~~~~~~~~"
 
-"xloop.sps:5.14: error: VALUE LABELS: p is not a variable name.
-    5 | VALUE LABELS p.
+"xloop.sps:4.14: error: VALUE LABELS: p is not a variable name.
+    4 | VALUE LABELS p.
       |              ^"
 
 error: LOOP: At end of input: Syntax error expecting END LOOP.
+])
+
+AT_CLEANUP
+
+
+AT_SETUP([NEW FILE inside LOOP])
+
+AT_DATA([xloop.sps], [dnl
+DATA LIST FREE / a.
+LOOP.
+NEW FILE.
+END LOOP.
+
+INPUT PROGRAM.
+DATA LIST FREE / a.
+LOOP.
+NEW FILE.
+END LOOP.
+END INPUT PROGRAM.
+])
+
+AT_CHECK([pspp -O format=csv xloop.sps],[1],
+["xloop.sps:3.1-3.8: error: NEW FILE: NEW FILE is not allowed inside DO IF or LOOP.
+    3 | NEW FILE.
+      | ^~~~~~~~"
+
+"xloop.sps:9.1-9.8: error: NEW FILE: NEW FILE is not allowed inside DO IF or LOOP.
+    9 | NEW FILE.
+      | ^~~~~~~~"
 ])
 
 AT_CLEANUP
