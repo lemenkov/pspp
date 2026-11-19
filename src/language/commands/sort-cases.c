@@ -43,9 +43,14 @@ cmd_sort_cases (struct lexer *lexer, struct dataset *ds)
   struct subcase ordering = SUBCASE_EMPTY_INITIALIZER;
   bool ok = false;
 
+  if (proc_in_temporary_transformations (ds))
+    {
+      lex_next_error (lexer, -2, -1, _("SORT CASES may not be used after TEMPORARY."));
+      return CMD_FAILURE;
+    }
+
   lex_match (lexer, T_BY);
 
-  proc_cancel_temporary_transformations (ds);
   if (!parse_sort_criteria (lexer, dataset_dict (ds), &ordering, NULL, NULL))
     return CMD_CASCADING_FAILURE;
 
