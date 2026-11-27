@@ -21,6 +21,7 @@ MSGMERGE=msgmerge
 MSGFMT=msgfmt
 
 POFILES = \
+	po/af.po \
 	po/ar.po \
 	po/ca.po \
 	po/de.po \
