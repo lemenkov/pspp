@@ -484,6 +484,8 @@ process_node (struct ods_reader *or, struct state_data *r)
                                        _xml ("table:number-columns-repeated"));
 
           r->col_span = value ? _xmlchar_to_int (value) : 1;
+          if (r->col_span < 1 || r->col_span > INT_MAX - r->col)
+            r->col_span = 1;
           r->col += r->col_span;
           xmlFree (value);
 
@@ -776,7 +778,7 @@ ods_make_reader (struct spreadsheet *spreadsheet,
                           (idx - n_var_specs + 1) * sizeof (*var_spec));
                   n_var_specs = idx + 1;
                 }
-              for (int i = 0; i < r->rsd.col_span; ++i)
+              for (int i = 0; i < r->rsd.col_span && i <= idx; ++i)
                 {
                   var_spec[idx - i].firstval.text = 0;
                   var_spec[idx - i].firstval.value = 0;
@@ -828,7 +830,7 @@ ods_make_reader (struct spreadsheet *spreadsheet,
               n_var_specs = idx + 1;
             }
 
-          for (int x = 0; x < r->rsd.col_span; ++x)
+          for (int x = 0; x < r->rsd.col_span && x <= idx; ++x)
           {
             var_spec [idx - x].firstval.type = xmlStrdup (type);
             var_spec [idx - x].firstval.text
