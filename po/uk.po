@@ -5,10 +5,10 @@
 # Yuri Chornoivan <yurchor@ukr.net>, 2013-2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: pspp 2.1.3\n"
+"Project-Id-Version: pspp 2.1.4\n"
 "Report-Msgid-Bugs-To: pspp-dev@gnu.org\n"
-"POT-Creation-Date: 2026-10-23 09:42-0700\n"
-"PO-Revision-Date: 2026-10-24 17:06+0300\n"
+"POT-Creation-Date: 2026-11-29 15:14-0800\n"
+"PO-Revision-Date: 2026-11-30 18:50+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -676,7 +676,7 @@ msgstr "Рядкова змінна %s з шириною %d є несумісн�
 msgid "String variable with width %d is not compatible with format %s.  Use format %s instead."
 msgstr "Рядкова змінна з шириною %d є несумісною з форматом %s. Скористайтеся форматом %s."
 
-#: src/data/format.c:1159 src/language/command.def:101
+#: src/data/format.c:1159 src/language/command.def:103
 #: src/ui/gui/var-type-dialog.ui:48
 msgid "Numeric"
 msgstr "Число"
@@ -705,28 +705,28 @@ msgstr "Долар"
 msgid "Custom"
 msgstr "Нетиповий"
 
-#: src/data/format.c:1198 src/language/command.def:106
+#: src/data/format.c:1198 src/language/command.def:108
 #: src/ui/gui/var-type-dialog.ui:167
 msgid "String"
 msgstr "Рядок"
 
-#: src/data/gnumeric-reader.c:649 src/data/ods-reader.c:612
+#: src/data/gnumeric-reader.c:649 src/data/ods-reader.c:614
 #, c-format
 msgid "Cannot convert the value in the spreadsheet cell %s to format (%s): %s"
 msgstr "Не вдалося перетворити значення у комірці електронної таблиці %s до формату (%s): %s"
 
-#: src/data/gnumeric-reader.c:673 src/data/ods-reader.c:683
+#: src/data/gnumeric-reader.c:673 src/data/ods-reader.c:685
 #, c-format
 msgid "There was a problem whilst reading the %s file `%s' (near line %d): `%s'"
 msgstr "Під час читання файла %s «%s» виникли проблеми (у околі рядка %d): «%s»"
 
-#: src/data/gnumeric-reader.c:703 src/data/ods-reader.c:722
+#: src/data/gnumeric-reader.c:703 src/data/ods-reader.c:724
 #, c-format
 msgid "Invalid cell range `%s'"
 msgstr "Некоректний діапазон комірок «%s»"
 
-#: src/data/gnumeric-reader.c:873 src/data/ods-reader.c:744
-#: src/data/ods-reader.c:868
+#: src/data/gnumeric-reader.c:873 src/data/ods-reader.c:746
+#: src/data/ods-reader.c:870
 #, c-format
 msgid "Selected sheet or range of spreadsheet `%s' is empty."
 msgstr "Вибраний аркуш або діапазон комірок електронної таблиці «%s» є порожнім."
@@ -816,47 +816,47 @@ msgstr "Помилка під час спроби відкрити «%s» для
 msgid "Internal error creating xmlTextWriter.  Please report this to %s."
 msgstr "Внутрішня помилка під час спроби створити xmlTextWriter. Будь ласка, повідомте про помилку сюди: %s."
 
-#: src/data/make-file.c:217
+#: src/data/make-file.c:219
 #, c-format
 msgid "Opening %s for writing: %s."
 msgstr "Відкриваємо %s для запису: %s."
 
-#: src/data/make-file.c:228
+#: src/data/make-file.c:230
 #, c-format
 msgid "Opening stream for %s: %s."
 msgstr "Відкриваємо потік для %s: %s."
 
-#: src/data/make-file.c:260
+#: src/data/make-file.c:262
 #, c-format
 msgid "Creating temporary file to replace %s: %s."
 msgstr "Створюємо тимчасовий файл на заміну %s: %s."
 
-#: src/data/make-file.c:277
+#: src/data/make-file.c:279
 #, c-format
 msgid "Creating temporary file %s: %s."
 msgstr "Створюємо тимчасовий файл %s: %s."
 
-#: src/data/make-file.c:289
+#: src/data/make-file.c:291
 #, c-format
 msgid "Opening stream for temporary file %s: %s."
 msgstr "Відкриваємо потік для тимчасового файла %s: %s."
 
-#: src/data/make-file.c:326
+#: src/data/make-file.c:328
 #, c-format
 msgid "Replacing %s by %s: %s."
 msgstr "Замінюємо %s на %s: %s."
 
-#: src/data/make-file.c:354
+#: src/data/make-file.c:356
 #, c-format
 msgid "Removing %s: %s."
 msgstr "Вилучаємо %s: %s."
 
-#: src/data/ods-reader.c:1064
+#: src/data/ods-reader.c:1066
 #, c-format
 msgid "Cannot open %s as a OpenDocument file: %s"
 msgstr "Не вдалося відкрити %s як файл OpenDocument: %s"
 
-#: src/data/ods-reader.c:1073
+#: src/data/ods-reader.c:1075
 #, c-format
 msgid "%s is not an OpenDocument file."
 msgstr "%s не є файлом OpenDocument."
@@ -2082,14 +2082,14 @@ msgstr "К-ть спостережень"
 #: src/language/commands/correlations.c:149
 #: src/language/commands/crosstabs.c:1069
 #: src/language/commands/descriptives.c:1011
-#: src/language/commands/examine.c:912 src/language/commands/frequencies.c:1328
+#: src/language/commands/examine.c:921 src/language/commands/frequencies.c:1328
 #: src/language/commands/friedman.c:251
-#: src/language/commands/jonckheere-terpstra.c:359
-#: src/language/commands/kruskal-wallis.c:266
+#: src/language/commands/jonckheere-terpstra.c:357
+#: src/language/commands/kruskal-wallis.c:262
 #: src/language/commands/ks-one-sample.c:279
 #: src/language/commands/logistic.c:1242
 #: src/language/commands/mann-whitney.c:185 src/language/commands/mcnemar.c:235
-#: src/language/commands/means-calc.c:439 src/language/commands/means.c:711
+#: src/language/commands/means-calc.c:439 src/language/commands/means.c:712
 #: src/language/commands/median.c:351 src/language/commands/npar-summary.c:107
 #: src/language/commands/oneway.c:981 src/language/commands/reliability.c:491
 #: src/language/commands/sign.c:69 src/language/commands/sign.c:70
@@ -2102,284 +2102,284 @@ msgid "N"
 msgstr "N"
 
 #: src/language/command.def:36
-msgid "New File"
-msgstr "Новий файл"
-
-#: src/language/command.def:37
 msgid "Output Modify"
 msgstr "Змінити виведення"
 
-#: src/language/command.def:38
+#: src/language/command.def:37
 msgid "Permissions"
 msgstr "Права доступу"
 
-#: src/language/command.def:39
+#: src/language/command.def:38
 msgid "Preserve"
 msgstr "Зберегти"
 
-#: src/language/command.def:40 src/language/command.def:41
+#: src/language/command.def:39 src/language/command.def:40
 msgid "Quit"
 msgstr "Вийти"
 
-#: src/language/command.def:42
+#: src/language/command.def:41
 msgid "Restore"
 msgstr "Відновити"
 
-#: src/language/command.def:43
+#: src/language/command.def:42
 msgid "Set"
 msgstr "Встановити"
 
-#: src/language/command.def:44
+#: src/language/command.def:43
 msgid "Show"
 msgstr "Показати"
 
-#: src/language/command.def:45
+#: src/language/command.def:44
 msgid "Subtitle"
 msgstr "Підзаголовок"
 
-#: src/language/command.def:46
+#: src/language/command.def:45
 msgid "Sysfile Info"
 msgstr "Дані щодо системи"
 
-#: src/language/command.def:47 src/output/output-item.c:737
+#: src/language/command.def:46 src/output/output-item.c:737
 msgid "Title"
 msgstr "Заголовок"
 
-#: src/language/command.def:50
+#: src/language/command.def:49
+msgid "New File"
+msgstr "Новий файл"
+
+#: src/language/command.def:52
 msgid "Add Files"
 msgstr "Додати файли"
 
-#: src/language/command.def:52 src/language/commands/list.c:81
+#: src/language/command.def:54 src/language/commands/list.c:81
 msgid "Data List"
 msgstr "Список даних"
 
-#: src/language/command.def:53
+#: src/language/command.def:55
 msgid "Get"
 msgstr "Отримати"
 
-#: src/language/command.def:54
+#: src/language/command.def:56
 msgid "Get Data"
 msgstr "Отримати дані"
 
-#: src/language/command.def:55
+#: src/language/command.def:57
 msgid "Import"
 msgstr "Імпортувати"
 
-#: src/language/command.def:56
+#: src/language/command.def:58
 msgid "Input Program"
 msgstr "Вхідна програма"
 
-#: src/language/command.def:57
+#: src/language/command.def:59
 msgid "Match Files"
 msgstr "Відповідність файлів"
 
-#: src/language/command.def:58
+#: src/language/command.def:60
 msgid "Matrix Data"
 msgstr "Дані матриці"
 
-#: src/language/command.def:59
+#: src/language/command.def:61
 msgid "Update"
 msgstr "Оновити"
 
-#: src/language/command.def:60
+#: src/language/command.def:62
 msgid "Dataset Activate"
 msgstr "Активувати набір даних"
 
-#: src/language/command.def:61
+#: src/language/command.def:63
 msgid "Dataset Declare"
 msgstr "Оголосити набір даних"
 
-#: src/language/command.def:62
+#: src/language/command.def:64
 msgid "Dataset Close"
 msgstr "Закрити набір даних"
 
-#: src/language/command.def:63
+#: src/language/command.def:65
 msgid "Dataset Copy"
 msgstr "Копія набору даних"
 
-#: src/language/command.def:64
+#: src/language/command.def:66
 msgid "Dataset Name"
 msgstr "Назва набору даних"
 
-#: src/language/command.def:65
+#: src/language/command.def:67
 msgid "Dataset Display"
 msgstr "Показ набору даних"
 
-#: src/language/command.def:66
+#: src/language/command.def:68
 msgid "Matrix"
 msgstr "Матриця"
 
-#: src/language/command.def:67
+#: src/language/command.def:69
 msgid "Matrix Convert"
 msgstr "Перетворення матриць"
 
-#: src/language/command.def:70
+#: src/language/command.def:72
 msgid "Add Value Labels"
 msgstr "Додати мітки значень"
 
-#: src/language/command.def:71
+#: src/language/command.def:73
 msgid "Add Document"
 msgstr "Додати документ"
 
-#: src/language/command.def:72
+#: src/language/command.def:74
 msgid "Apply Dictionary"
 msgstr "Застосувати словник"
 
-#: src/language/command.def:73
+#: src/language/command.def:75
 msgid "Datafile Attribute"
 msgstr "Атрибут файла даних"
 
-#: src/language/command.def:74 src/ui/gui/examine.ui:317
+#: src/language/command.def:76 src/ui/gui/examine.ui:317
 #: src/ui/gui/factor.ui:444 src/ui/gui/histogram.ui:146 src/ui/gui/roc.ui:329
 msgid "Display"
 msgstr "Показати"
 
-#: src/language/command.def:75
+#: src/language/command.def:77
 msgid "Display Variable Sets"
 msgstr "Показати набори змінних"
 
-#: src/language/command.def:76 src/language/commands/sys-file-info.c:529
+#: src/language/command.def:78 src/language/commands/sys-file-info.c:529
 msgid "Document"
 msgstr "Документ"
 
-#: src/language/command.def:77
+#: src/language/command.def:79
 msgid "Drop Documents"
 msgstr "Відкинути документи"
 
-#: src/language/command.def:78
+#: src/language/command.def:80
 msgid "Formats"
 msgstr "Формати"
 
-#: src/language/command.def:79
+#: src/language/command.def:81
 msgid "Leave"
 msgstr "Вийти"
 
-#: src/language/command.def:80 src/language/commands/sys-file-info.c:565
+#: src/language/command.def:82 src/language/commands/sys-file-info.c:565
 #: src/ui/gui/psppire-var-info.c:53 src/ui/gui/psppire-var-sheet-header.c:73
 #: src/ui/gui/missing-val-dialog.c:380 src/ui/gui/examine.ui:498
 #: src/ui/gui/t-test.ui:104
 msgid "Missing Values"
 msgstr "Пропущені значення"
 
-#: src/language/command.def:81 src/language/commands/mrsets.c:576
+#: src/language/command.def:83 src/language/commands/mrsets.c:576
 msgid "Multiple Response Sets"
 msgstr "Набори множин відповідей"
 
-#: src/language/command.def:82
+#: src/language/command.def:84
 msgid "Print Formats"
 msgstr "Формати друку"
 
-#: src/language/command.def:83 src/ui/gui/split-file.ui:25
+#: src/language/command.def:85 src/ui/gui/split-file.ui:25
 msgid "Split File"
 msgstr "Розділити файл"
 
-#: src/language/command.def:84 src/language/commands/sys-file-info.c:670
+#: src/language/command.def:86 src/language/commands/sys-file-info.c:670
 #: src/ui/gui/psppire-var-info.c:54 src/ui/gui/psppire-var-sheet-header.c:70
 #: src/ui/gui/val-labs-dialog.c:489 src/ui/gui/val-labs-dialog.ui:194
 msgid "Value Labels"
 msgstr "Мітки значень"
 
-#: src/language/command.def:85
+#: src/language/command.def:87
 msgid "Variable Alignment"
 msgstr "Вирівнювання змінної"
 
-#: src/language/command.def:86
+#: src/language/command.def:88
 msgid "Variable Attribute"
 msgstr "Атрибут змінної"
 
-#: src/language/command.def:87
+#: src/language/command.def:89
 msgid "Variable Labels"
 msgstr "Мітки змінної"
 
-#: src/language/command.def:88
+#: src/language/command.def:90
 msgid "Variable Level"
 msgstr "Рівень змінної"
 
-#: src/language/command.def:89
+#: src/language/command.def:91
 msgid "Variable Role"
 msgstr "Роль змінної"
 
-#: src/language/command.def:90
+#: src/language/command.def:92
 msgid "Variable Width"
 msgstr "Ширина змінної"
 
-#: src/language/command.def:91
+#: src/language/command.def:93
 msgid "Vector"
 msgstr "Вектор"
 
-#: src/language/command.def:92 src/language/commands/sys-file-info.c:231
+#: src/language/command.def:94 src/language/commands/sys-file-info.c:231
 msgid "Weight"
 msgstr "Вага"
 
-#: src/language/command.def:93
+#: src/language/command.def:95
 msgid "Write Formats"
 msgstr "Формати запису"
 
-#: src/language/command.def:96
+#: src/language/command.def:98
 msgid "Break"
 msgstr "Перервати"
 
-#: src/language/command.def:97
+#: src/language/command.def:99
 msgid "Compute"
 msgstr "Обчислити"
 
-#: src/language/command.def:98
+#: src/language/command.def:100
 msgid "Do If"
 msgstr "Виконувати якщо"
 
-#: src/language/command.def:99
+#: src/language/command.def:101
 msgid "If"
 msgstr "Якщо"
 
-#: src/language/command.def:100
+#: src/language/command.def:102
 msgid "Loop"
 msgstr "Цикл"
 
-#: src/language/command.def:102
+#: src/language/command.def:104
 msgid "Print Eject"
 msgstr "Виштовхування друку"
 
-#: src/language/command.def:103
+#: src/language/command.def:105
 msgid "Print Space"
 msgstr "Інтервал друку"
 
-#: src/language/command.def:104
+#: src/language/command.def:106
 msgid "Print"
 msgstr "Надрукувати"
 
-#: src/language/command.def:105
+#: src/language/command.def:107
 msgid "Recode"
 msgstr "Перекодувати"
 
-#: src/language/command.def:107
+#: src/language/command.def:109
 msgid "Write"
 msgstr "Записати"
 
-#: src/language/command.def:108
+#: src/language/command.def:110
 msgid "XExport"
 msgstr "X-експорт"
 
-#: src/language/command.def:109
+#: src/language/command.def:111
 msgid "XSave"
 msgstr "X-збереження"
 
-#: src/language/command.def:112
+#: src/language/command.def:114
 msgid "Select If"
 msgstr "Вибрати, якщо"
 
-#: src/language/command.def:115
+#: src/language/command.def:117
 msgid "Aggregate"
 msgstr "Агрегувати"
 
-#: src/language/command.def:116
+#: src/language/command.def:118
 msgid "Autorecode"
 msgstr "Автоперекодувати"
 
-#: src/language/command.def:117
+#: src/language/command.def:119
 msgid "Begin Data"
 msgstr "Початок даних"
 
-#: src/language/command.def:118 src/language/commands/crosstabs.c:73
+#: src/language/command.def:120 src/language/commands/crosstabs.c:73
 #: src/language/commands/crosstabs.c:939 src/language/commands/ctables.c:330
 #: src/language/commands/frequencies.c:1230 src/language/commands/graph.c:204
 #: src/language/commands/quick-cluster.c:705
@@ -2388,120 +2388,120 @@ msgstr "Початок даних"
 msgid "Count"
 msgstr "Кількість"
 
-#: src/language/command.def:119 src/ui/gui/crosstabs.ui:99
+#: src/language/command.def:121 src/ui/gui/crosstabs.ui:99
 msgid "Crosstabs"
 msgstr "Таблиці спряженості"
 
-#: src/language/command.def:120
+#: src/language/command.def:122
 msgid "Ctables"
 msgstr "C-таблиці"
 
-#: src/language/command.def:121 src/language/commands/correlations.c:120
+#: src/language/command.def:123 src/language/commands/correlations.c:120
 msgid "Correlations"
 msgstr "Кореляції"
 
-#: src/language/command.def:122
+#: src/language/command.def:124
 msgid "Delete Variables"
 msgstr "Вилучити змінні"
 
-#: src/language/command.def:123 src/language/commands/examine.c:722
+#: src/language/command.def:125 src/language/commands/examine.c:731
 #: src/language/commands/oneway.c:974 src/ui/gui/descriptives.ui:25
 msgid "Descriptives"
 msgstr "Описова статистика"
 
-#: src/language/command.def:124
+#: src/language/command.def:126
 msgid "Examine"
 msgstr "Оглянути"
 
-#: src/language/command.def:125
+#: src/language/command.def:127
 msgid "Execute"
 msgstr "Виконати"
 
-#: src/language/command.def:126
+#: src/language/command.def:128
 msgid "Export"
 msgstr "Експортувати"
 
-#: src/language/command.def:127 src/language/commands/factor.c:1559
+#: src/language/command.def:129 src/language/commands/factor.c:1559
 #: src/language/commands/factor.c:1638 src/language/commands/factor.c:1700
 msgid "Factor"
 msgstr "Фактор"
 
-#: src/language/command.def:128
+#: src/language/command.def:130
 msgid "Filter"
 msgstr "Фільтр"
 
-#: src/language/command.def:129
+#: src/language/command.def:131
 msgid "Flip"
 msgstr "Перевернути"
 
-#: src/language/command.def:130 src/language/commands/chisquare.c:235
+#: src/language/command.def:132 src/language/commands/chisquare.c:235
 #: src/language/commands/cochran.c:150 src/language/commands/median.c:305
 #: src/language/commands/sign.c:66 src/ui/gui/frequencies.ui:675
 msgid "Frequencies"
 msgstr "Частоти"
 
-#: src/language/command.def:131
+#: src/language/command.def:133
 msgid "GLM"
 msgstr "GLM"
 
-#: src/language/command.def:132
+#: src/language/command.def:134
 msgid "Graph"
 msgstr "Графік"
 
-#: src/language/command.def:133
+#: src/language/command.def:135
 msgid "List"
 msgstr "Список"
 
-#: src/language/command.def:134 src/ui/gui/logistic.ui:219
+#: src/language/command.def:136 src/ui/gui/logistic.ui:219
 msgid "Logistic Regression"
 msgstr "Логістична регресія"
 
-#: src/language/command.def:135 src/ui/gui/means.ui:25
+#: src/language/command.def:137 src/ui/gui/means.ui:25
 msgid "Means"
 msgstr "Середні"
 
-#: src/language/command.def:136
+#: src/language/command.def:138
 msgid "Nonparametric Tests"
 msgstr "Непараметричні перевірки"
 
-#: src/language/command.def:137
+#: src/language/command.def:139
 msgid "Oneway"
 msgstr "Однобічний"
 
-#: src/language/command.def:138
+#: src/language/command.def:140
 msgid "Pearson Correlations"
 msgstr "Кореляції Пірсона"
 
-#: src/language/command.def:139
+#: src/language/command.def:141
 msgid "Quick Cluster"
 msgstr "Швидкий кластер"
 
-#: src/language/command.def:140
+#: src/language/command.def:142
 msgid "Rank"
 msgstr "Ранг"
 
-#: src/language/command.def:141 src/language/commands/regression.c:939
+#: src/language/command.def:143 src/language/commands/regression.c:946
 #: src/ui/gui/regression.ui:20
 msgid "Regression"
 msgstr "Регресія"
 
-#: src/language/command.def:142
+#: src/language/command.def:144
 msgid "Reliability"
 msgstr "Вірогідність"
 
-#: src/language/command.def:143
+#: src/language/command.def:145
 msgid "Rename Variables"
 msgstr "Перейменувати змінні"
 
-#: src/language/command.def:144
+#: src/language/command.def:146
 msgid "ROC"
 msgstr "ROC"
 
-#: src/language/command.def:145 src/ui/gui/var-type-dialog.ui:293
+#: src/language/command.def:147 src/ui/gui/var-type-dialog.ui:293
 msgid "Sample"
 msgstr "Вибірка"
 
-#: src/language/command.def:146
+#: src/language/command.def:148
 #: src/ui/gui/psppire-dialog-action-aggregate.c:211
 #: src/ui/gui/psppire-data-window.c:494 src/ui/gui/psppire-data-window.c:498
 #: src/ui/gui/psppire-output-window.c:315
@@ -2510,59 +2510,59 @@ msgstr "Вибірка"
 msgid "Save"
 msgstr "Зберегти"
 
-#: src/language/command.def:147
+#: src/language/command.def:149
 msgid "Save Data Collection"
 msgstr "Зберегти збірку даних"
 
-#: src/language/command.def:148
+#: src/language/command.def:150
 msgid "Save Translate"
 msgstr "Зберегти трансляцію"
 
-#: src/language/command.def:149 src/ui/gui/sort.ui:25
+#: src/language/command.def:151 src/ui/gui/sort.ui:25
 msgid "Sort Cases"
 msgstr "Упорядковування спостережень"
 
-#: src/language/command.def:150
+#: src/language/command.def:152
 msgid "Sort Variables"
 msgstr "Упорядковування змінних"
 
-#: src/language/command.def:151
+#: src/language/command.def:153
 msgid "T-Test"
 msgstr "T-перевірка"
 
-#: src/language/command.def:152
+#: src/language/command.def:154
 msgid "Temporary"
 msgstr "Тимчасове"
 
-#: src/language/command.def:153
+#: src/language/command.def:155
 msgid "Use"
 msgstr "Використати"
 
-#: src/language/command.def:156
+#: src/language/command.def:158
 msgid "End Case"
 msgstr "Кінець спостереження"
 
-#: src/language/command.def:157
+#: src/language/command.def:159
 msgid "End File"
 msgstr "Кінець файла"
 
-#: src/language/command.def:158
+#: src/language/command.def:160
 msgid "Reread"
 msgstr "Перечитати"
 
-#: src/language/command.def:161
+#: src/language/command.def:163
 msgid "Else If"
 msgstr "Інакше, якщо"
 
-#: src/language/command.def:162
+#: src/language/command.def:164
 msgid "Else"
 msgstr "інакше"
 
-#: src/language/command.def:163
+#: src/language/command.def:165
 msgid "End If"
 msgstr "Кінець якщо"
 
-#: src/language/command.def:164
+#: src/language/command.def:166
 msgid "End Loop"
 msgstr "Кінець циклу"
 
@@ -3323,7 +3323,7 @@ msgid "Mean average"
 msgstr "Середнє"
 
 #: src/language/commands/aggregate.h:36 src/language/commands/ctables.c:373
-#: src/language/commands/examine.c:736 src/language/commands/frequencies.c:99
+#: src/language/commands/examine.c:745 src/language/commands/frequencies.c:99
 #: src/language/commands/means-calc.c:442 src/language/commands/median.c:352
 #: src/ui/gui/psppire-dialog-action-frequencies.c:52
 msgid "Median"
@@ -3502,32 +3502,32 @@ msgstr "Біноміальна перевірка"
 #: src/language/commands/crosstabs.c:1504
 #: src/language/commands/crosstabs.c:1548 src/language/commands/ctables.c:4598
 #: src/language/commands/descriptives.c:1009
-#: src/language/commands/examine.c:591 src/language/commands/examine.c:728
-#: src/language/commands/examine.c:823 src/language/commands/examine.c:911
+#: src/language/commands/examine.c:591 src/language/commands/examine.c:737
+#: src/language/commands/examine.c:832 src/language/commands/examine.c:920
 #: src/language/commands/factor.c:1616 src/language/commands/factor.c:1739
 #: src/language/commands/factor.c:1769 src/language/commands/factor.c:1933
 #: src/language/commands/factor.c:1967 src/language/commands/frequencies.c:278
 #: src/language/commands/frequencies.c:1315
 #: src/language/commands/frequencies.c:1326
 #: src/language/commands/friedman.c:250 src/language/commands/glm.c:652
-#: src/language/commands/jonckheere-terpstra.c:351
-#: src/language/commands/kruskal-wallis.c:265
-#: src/language/commands/kruskal-wallis.c:313
+#: src/language/commands/jonckheere-terpstra.c:349
+#: src/language/commands/kruskal-wallis.c:261
+#: src/language/commands/kruskal-wallis.c:309
 #: src/language/commands/ks-one-sample.c:278
 #: src/language/commands/logistic.c:1081 src/language/commands/logistic.c:1211
 #: src/language/commands/logistic.c:1241
 #: src/language/commands/mann-whitney.c:184
 #: src/language/commands/mann-whitney.c:247 src/language/commands/mcnemar.c:234
-#: src/language/commands/means.c:757 src/language/commands/means.c:810
+#: src/language/commands/means.c:758 src/language/commands/means.c:811
 #: src/language/commands/median.c:315 src/language/commands/median.c:350
 #: src/language/commands/npar-summary.c:106 src/language/commands/oneway.c:902
 #: src/language/commands/oneway.c:980 src/language/commands/oneway.c:1079
 #: src/language/commands/oneway.c:1167 src/language/commands/oneway.c:1299
 #: src/language/commands/quick-cluster.c:704
-#: src/language/commands/regression.c:769
-#: src/language/commands/regression.c:801
-#: src/language/commands/regression.c:931
-#: src/language/commands/regression.c:997
+#: src/language/commands/regression.c:772
+#: src/language/commands/regression.c:804
+#: src/language/commands/regression.c:938
+#: src/language/commands/regression.c:1004
 #: src/language/commands/reliability.c:490
 #: src/language/commands/reliability.c:531
 #: src/language/commands/reliability.c:584
@@ -3586,13 +3586,13 @@ msgstr "Група 2"
 #: src/language/commands/binomial.c:196 src/language/commands/chisquare.c:223
 #: src/language/commands/chisquare.c:257 src/language/commands/crosstabs.c:1074
 #: src/language/commands/crosstabs.c:1357 src/language/commands/ctables.c:4281
-#: src/language/commands/examine.c:916 src/language/commands/factor.c:1617
-#: src/language/commands/frequencies.c:320 src/language/commands/glm.c:735
-#: src/language/commands/kruskal-wallis.c:301
+#: src/language/commands/examine.c:925 src/language/commands/factor.c:1617
+#: src/language/commands/frequencies.c:320 src/language/commands/glm.c:733
+#: src/language/commands/kruskal-wallis.c:297
 #: src/language/commands/logistic.c:1247
-#: src/language/commands/mann-whitney.c:197 src/language/commands/means.c:707
+#: src/language/commands/mann-whitney.c:197 src/language/commands/means.c:708
 #: src/language/commands/oneway.c:911 src/language/commands/oneway.c:1001
-#: src/language/commands/regression.c:939
+#: src/language/commands/regression.c:946
 #: src/language/commands/reliability.c:496 src/language/commands/sign.c:75
 #: src/language/commands/wilcoxon.c:239
 #: src/ui/gui/psppire-dialog-action-crosstabs.c:93
@@ -3605,14 +3605,14 @@ msgstr "Загалом"
 #: src/language/commands/descriptives.c:605 src/language/commands/factor.c:1520
 #: src/language/commands/factor.c:1563 src/language/commands/factor.c:1721
 #: src/language/commands/factor.c:1939 src/language/commands/frequencies.c:1319
-#: src/language/commands/kruskal-wallis.c:270
-#: src/language/commands/kruskal-wallis.c:319
+#: src/language/commands/kruskal-wallis.c:266
+#: src/language/commands/kruskal-wallis.c:315
 #: src/language/commands/ks-one-sample.c:316 src/language/commands/list.c:85
 #: src/language/commands/logistic.c:1098
-#: src/language/commands/mann-whitney.c:254 src/language/commands/means.c:719
-#: src/language/commands/means.c:799 src/language/commands/median.c:358
+#: src/language/commands/mann-whitney.c:254 src/language/commands/means.c:720
+#: src/language/commands/means.c:800 src/language/commands/median.c:358
 #: src/language/commands/oneway.c:914 src/language/commands/oneway.c:1086
-#: src/language/commands/regression.c:826
+#: src/language/commands/regression.c:829
 #: src/language/commands/reliability.c:538
 #: src/language/commands/sys-file-info.c:219
 #: src/language/commands/sys-file-info.c:546
@@ -3640,7 +3640,7 @@ msgid "Expected N"
 msgstr "Очікуване N"
 
 #: src/language/commands/chisquare.c:186 src/language/commands/chisquare.c:243
-#: src/language/commands/crosstabs.c:78 src/language/commands/regression.c:939
+#: src/language/commands/crosstabs.c:78 src/language/commands/regression.c:946
 #: src/ui/gui/psppire-dialog-action-crosstabs.c:95
 msgid "Residual"
 msgstr "Залишки"
@@ -3649,7 +3649,7 @@ msgstr "Залишки"
 #: src/language/commands/cochran.c:185 src/language/commands/crosstabs.c:1436
 #: src/language/commands/crosstabs.c:1457
 #: src/language/commands/crosstabs.c:1496
-#: src/language/commands/crosstabs.c:1542 src/language/commands/examine.c:828
+#: src/language/commands/crosstabs.c:1542 src/language/commands/examine.c:837
 #: src/language/commands/reliability.c:600
 #: src/language/commands/reliability.c:603
 #: src/language/commands/split-file.c:90 src/language/commands/split-file.c:91
@@ -3663,7 +3663,7 @@ msgstr "Значення"
 #: src/language/commands/data-parser.c:775
 #: src/language/commands/descriptives.c:1022
 #: src/language/commands/friedman.c:226
-#: src/language/commands/jonckheere-terpstra.c:367
+#: src/language/commands/jonckheere-terpstra.c:365
 #: src/language/commands/matrix.c:6094 src/language/commands/matrix.c:8582
 #: src/language/commands/npar-summary.c:113 src/language/commands/print.c:454
 #: src/language/commands/quick-cluster.c:546 src/language/commands/runs.c:331
@@ -3676,7 +3676,7 @@ msgstr "Змінна"
 
 #: src/language/commands/chisquare.c:320 src/language/commands/cochran.c:181
 #: src/language/commands/friedman.c:246
-#: src/language/commands/kruskal-wallis.c:311
+#: src/language/commands/kruskal-wallis.c:307
 #: src/language/commands/mann-whitney.c:244 src/language/commands/mcnemar.c:231
 #: src/language/commands/median.c:347 src/language/commands/sign.c:100
 #: src/language/commands/wilcoxon.c:268
@@ -3690,10 +3690,10 @@ msgstr "χ-квадрат"
 #: src/language/commands/chisquare.c:324 src/language/commands/cochran.c:191
 #: src/language/commands/crosstabs.c:1437 src/language/commands/examine.c:662
 #: src/language/commands/factor.c:1972 src/language/commands/friedman.c:257
-#: src/language/commands/glm.c:656 src/language/commands/kruskal-wallis.c:315
+#: src/language/commands/glm.c:656 src/language/commands/kruskal-wallis.c:311
 #: src/language/commands/logistic.c:1085 src/language/commands/median.c:354
 #: src/language/commands/oneway.c:904 src/language/commands/oneway.c:1171
-#: src/language/commands/regression.c:933
+#: src/language/commands/regression.c:940
 #: src/language/commands/t-test-indep.c:267
 #: src/language/commands/t-test-one-sample.c:75
 #: src/language/commands/t-test-paired.c:253
@@ -3702,7 +3702,7 @@ msgstr "df"
 
 #: src/language/commands/chisquare.c:325 src/language/commands/cochran.c:192
 #: src/language/commands/friedman.c:258
-#: src/language/commands/kruskal-wallis.c:316
+#: src/language/commands/kruskal-wallis.c:312
 #: src/language/commands/median.c:355
 msgid "Asymp. Sig."
 msgstr "Асимпт. знач."
@@ -3810,7 +3810,7 @@ msgid "Descriptive Statistics"
 msgstr "Описова статистика"
 
 #: src/language/commands/correlations.c:89 src/language/commands/ctables.c:372
-#: src/language/commands/descriptives.c:111 src/language/commands/examine.c:728
+#: src/language/commands/descriptives.c:111 src/language/commands/examine.c:737
 #: src/language/commands/factor.c:1934 src/language/commands/frequencies.c:97
 #: src/language/commands/graph.c:210 src/language/commands/ks-one-sample.c:290
 #: src/language/commands/means-calc.c:438
@@ -3826,7 +3826,7 @@ msgstr "Описова статистика"
 msgid "Mean"
 msgstr "Середнє"
 
-#: src/language/commands/correlations.c:90 src/language/commands/examine.c:737
+#: src/language/commands/correlations.c:90 src/language/commands/examine.c:746
 #: src/language/commands/factor.c:1935
 #: src/language/commands/ks-one-sample.c:290
 #: src/language/commands/means-calc.c:440
@@ -3930,21 +3930,21 @@ msgstr "%s має бути вказано до %s."
 msgid "Summary"
 msgstr "Резюме"
 
-#: src/language/commands/crosstabs.c:1070 src/language/commands/examine.c:913
+#: src/language/commands/crosstabs.c:1070 src/language/commands/examine.c:922
 #: src/language/commands/frequencies.c:280
 #: src/language/commands/frequencies.c:1230
-#: src/language/commands/logistic.c:1243 src/language/commands/means.c:714
+#: src/language/commands/logistic.c:1243 src/language/commands/means.c:715
 #: src/language/commands/reliability.c:492
 msgid "Percent"
 msgstr "Відсоток"
 
-#: src/language/commands/crosstabs.c:1073 src/language/commands/examine.c:915
-#: src/language/commands/means.c:698 src/language/commands/reliability.c:495
+#: src/language/commands/crosstabs.c:1073 src/language/commands/examine.c:924
+#: src/language/commands/means.c:699 src/language/commands/reliability.c:495
 #: src/language/commands/sys-file-info.c:222
 msgid "Cases"
 msgstr "Спостереження"
 
-#: src/language/commands/crosstabs.c:1074 src/language/commands/examine.c:915
+#: src/language/commands/crosstabs.c:1074 src/language/commands/examine.c:924
 #: src/language/commands/frequencies.c:297
 #: src/language/commands/frequencies.c:1330
 #: src/language/commands/quick-cluster.c:724
@@ -3953,7 +3953,7 @@ msgid "Valid"
 msgstr "Чинний"
 
 #: src/language/commands/crosstabs.c:1074 src/language/commands/ctables.c:375
-#: src/language/commands/examine.c:915 src/language/commands/frequencies.c:312
+#: src/language/commands/examine.c:924 src/language/commands/frequencies.c:312
 #: src/language/commands/frequencies.c:1331
 msgid "Missing"
 msgstr "Не вистачає"
@@ -4337,7 +4337,7 @@ msgid "Unweighted Column Total N %"
 msgstr "Незважене загальне N стовпчика %"
 
 #: src/language/commands/ctables.c:371 src/language/commands/descriptives.c:121
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:109
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:109
 #: src/language/commands/graph.c:212 src/language/commands/ks-one-sample.c:285
 #: src/language/commands/means-calc.c:448
 #: src/language/commands/npar-summary.c:110 src/language/commands/oneway.c:990
@@ -4355,7 +4355,7 @@ msgid "Unweighted Median"
 msgstr "Незважена медіана"
 
 #: src/language/commands/ctables.c:374 src/language/commands/descriptives.c:120
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:108
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:108
 #: src/language/commands/graph.c:213 src/language/commands/ks-one-sample.c:285
 #: src/language/commands/means-calc.c:447
 #: src/language/commands/npar-summary.c:110 src/language/commands/oneway.c:990
@@ -4378,7 +4378,7 @@ msgid "Unweighted Mode"
 msgstr "Незважена мода"
 
 #: src/language/commands/ctables.c:378 src/language/commands/descriptives.c:119
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:107
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:107
 #: src/language/commands/means-calc.c:449
 #: src/ui/gui/psppire-dialog-action-descriptives.c:43
 #: src/ui/gui/psppire-dialog-action-frequencies.c:48
@@ -4438,7 +4438,7 @@ msgid "Unweighted Valid N"
 msgstr "Незважене чинне N"
 
 #: src/language/commands/ctables.c:388 src/language/commands/descriptives.c:114
-#: src/language/commands/examine.c:736 src/language/commands/frequencies.c:102
+#: src/language/commands/examine.c:745 src/language/commands/frequencies.c:102
 #: src/language/commands/means-calc.c:450
 #: src/ui/gui/psppire-dialog-action-descriptives.c:46
 #: src/ui/gui/psppire-dialog-action-frequencies.c:45
@@ -5066,7 +5066,7 @@ msgstr "Ст. похибка"
 msgid "Std Dev"
 msgstr "Стд. відхил."
 
-#: src/language/commands/descriptives.c:115 src/language/commands/examine.c:738
+#: src/language/commands/descriptives.c:115 src/language/commands/examine.c:747
 #: src/language/commands/frequencies.c:103
 #: src/language/commands/means-calc.c:451
 #: src/ui/gui/psppire-dialog-action-descriptives.c:47
@@ -5080,7 +5080,7 @@ msgstr "Ексцес"
 msgid "S.E. Kurt"
 msgstr "Ексц. ст. похибки"
 
-#: src/language/commands/descriptives.c:117 src/language/commands/examine.c:738
+#: src/language/commands/descriptives.c:117 src/language/commands/examine.c:747
 #: src/language/commands/frequencies.c:105
 #: src/language/commands/means-calc.c:453
 #: src/ui/gui/psppire-dialog-action-descriptives.c:48
@@ -5117,7 +5117,7 @@ msgid "Names"
 msgstr "Назва"
 
 #: src/language/commands/descriptives.c:602 src/language/commands/glm.c:662
-#: src/language/commands/regression.c:938
+#: src/language/commands/regression.c:945
 msgid "Source"
 msgstr "Джерело"
 
@@ -5198,8 +5198,8 @@ msgid "Tukey's Hinges"
 msgstr "Кутові точки Тукі"
 
 #: src/language/commands/examine.c:599 src/language/commands/examine.c:672
-#: src/language/commands/examine.c:745 src/language/commands/examine.c:845
-#: src/language/commands/examine.c:924 src/language/commands/mann-whitney.c:200
+#: src/language/commands/examine.c:754 src/language/commands/examine.c:854
+#: src/language/commands/examine.c:933 src/language/commands/mann-whitney.c:200
 #: src/language/commands/median.c:319 src/language/commands/t-test-indep.c:227
 #: src/language/commands/t-test-indep.c:282
 #: src/language/commands/t-test-one-sample.c:87
@@ -5214,7 +5214,7 @@ msgstr "Тести нормальності"
 msgid "Shapiro-Wilk"
 msgstr "Шапіро-Вілк"
 
-#: src/language/commands/examine.c:661 src/language/commands/examine.c:725
+#: src/language/commands/examine.c:661 src/language/commands/examine.c:734
 #: src/ui/gui/psppire-checkbox-treeview.c:73
 msgid "Statistic"
 msgstr "Статистика"
@@ -5222,80 +5222,84 @@ msgstr "Статистика"
 #: src/language/commands/examine.c:663 src/language/commands/factor.c:1973
 #: src/language/commands/glm.c:659 src/language/commands/logistic.c:1086
 #: src/language/commands/oneway.c:907 src/language/commands/oneway.c:1083
-#: src/language/commands/oneway.c:1302 src/language/commands/regression.c:808
-#: src/language/commands/regression.c:936
+#: src/language/commands/oneway.c:1302 src/language/commands/regression.c:811
+#: src/language/commands/regression.c:943
 #: src/language/commands/t-test-indep.c:263
 #: src/language/commands/t-test-paired.c:196
 msgid "Sig."
 msgstr "Знач."
 
-#: src/language/commands/examine.c:724
+#: src/language/commands/examine.c:733
 msgid "Aspect"
 msgstr "Аспект"
 
-#: src/language/commands/examine.c:725 src/language/commands/oneway.c:982
+#: src/language/commands/examine.c:734 src/language/commands/oneway.c:982
 #: src/language/commands/oneway.c:1169 src/language/commands/oneway.c:1301
-#: src/language/commands/regression.c:804 src/language/commands/roc.c:871
+#: src/language/commands/regression.c:807 src/language/commands/roc.c:871
 msgid "Std. Error"
 msgstr "Станд. похибка"
 
-#: src/language/commands/examine.c:731 src/language/commands/oneway.c:985
+#: src/language/commands/examine.c:740 src/language/commands/oneway.c:985
 #, c-format
 msgid "%g%% Confidence Interval for Mean"
 msgstr "%g%%-ий довірчий інтервал для середнього"
 
-#: src/language/commands/examine.c:733 src/language/commands/oneway.c:987
-#: src/language/commands/oneway.c:1308 src/language/commands/regression.c:815
+#: src/language/commands/examine.c:742 src/language/commands/oneway.c:987
+#: src/language/commands/oneway.c:1308 src/language/commands/regression.c:818
 #: src/language/commands/roc.c:878
 msgid "Lower Bound"
 msgstr "Нижня межа"
 
-#: src/language/commands/examine.c:734 src/language/commands/oneway.c:988
-#: src/language/commands/oneway.c:1309 src/language/commands/regression.c:816
+#: src/language/commands/examine.c:743 src/language/commands/oneway.c:988
+#: src/language/commands/oneway.c:1309 src/language/commands/regression.c:819
 #: src/language/commands/roc.c:879
 msgid "Upper Bound"
 msgstr "Верхня межа"
 
-#: src/language/commands/examine.c:736
+#: src/language/commands/examine.c:745
 msgid "5% Trimmed Mean"
 msgstr "5% обрізане середнє"
 
-#: src/language/commands/examine.c:738
+#: src/language/commands/examine.c:747
 msgid "Interquartile Range"
 msgstr "Міжквартильний діапазон"
 
-#: src/language/commands/examine.c:820
+#: src/language/commands/examine.c:829
 msgid "Extreme Values"
 msgstr "Екстремуми"
 
-#: src/language/commands/examine.c:827 src/language/commands/list.c:91
+#: src/language/commands/examine.c:836 src/language/commands/list.c:91
 #: src/language/commands/quick-cluster.c:617
 msgid "Case Number"
 msgstr "Номер спостереження"
 
-#: src/language/commands/examine.c:831
+#: src/language/commands/examine.c:840
 msgid "Order"
 msgstr "Порядок"
 
 #. TRANSLATORS: This is a noun, not an adjective.
-#: src/language/commands/examine.c:837
+#: src/language/commands/examine.c:846
 msgid "Extreme"
 msgstr "Екстремум"
 
-#: src/language/commands/examine.c:838
+#: src/language/commands/examine.c:847
 msgid "Highest"
 msgstr "Найвищий"
 
-#: src/language/commands/examine.c:838
+#: src/language/commands/examine.c:847
 msgid "Lowest"
 msgstr "Найнижчий"
 
-#: src/language/commands/examine.c:908 src/language/commands/logistic.c:1239
-#: src/language/commands/means.c:695 src/language/commands/reliability.c:487
+#: src/language/commands/examine.c:917 src/language/commands/logistic.c:1239
+#: src/language/commands/means.c:696 src/language/commands/reliability.c:487
 msgid "Case Processing Summary"
 msgstr "Резюме обробки спостережень"
 
-#: src/language/commands/examine.c:1705
+#: src/language/commands/examine.c:1694
+msgid "CINTERVAL must be lie between 0 and 100, inclusive."
+msgstr "CINTERVAL має належати відрізку від 0 до 100, включно з кінцями."
+
+#: src/language/commands/examine.c:1720
 #, c-format
 msgid "%s and %s are mutually exclusive."
 msgstr "%s та %s є взаємовиключними."
@@ -5556,7 +5560,7 @@ msgid "Unexpected end of file reading %s temporary file."
 msgstr "Неочікуваний кінець файла під час читання файла тимчасових даних %s."
 
 #: src/language/commands/frequencies.c:279
-#: src/language/commands/logistic.c:1292
+#: src/language/commands/logistic.c:1289
 #: src/output/charts/plot-hist-cairo.c:122
 msgid "Frequency"
 msgstr "Частота"
@@ -5584,14 +5588,14 @@ msgid "Omitting bar chart, which has no values."
 msgstr "Пропускаємо стовпчикову діаграму, у якій немає значень."
 
 #: src/language/commands/friedman.c:220
-#: src/language/commands/kruskal-wallis.c:263
+#: src/language/commands/kruskal-wallis.c:259
 #: src/language/commands/mann-whitney.c:182
 #: src/language/commands/wilcoxon.c:229
 msgid "Ranks"
 msgstr "Ранги"
 
 #: src/language/commands/friedman.c:222 src/language/commands/friedman.c:223
-#: src/language/commands/kruskal-wallis.c:267
+#: src/language/commands/kruskal-wallis.c:263
 #: src/language/commands/mann-whitney.c:186
 #: src/language/commands/wilcoxon.c:234
 msgid "Mean Rank"
@@ -5602,7 +5606,7 @@ msgid "Kendall's W"
 msgstr "W Кендала"
 
 #: src/language/commands/friedman.c:256
-#: src/language/commands/kruskal-wallis.c:314
+#: src/language/commands/kruskal-wallis.c:310
 #: src/language/commands/median.c:353
 msgid "Chi-Square"
 msgstr "χ-квадрат"
@@ -5655,12 +5659,12 @@ msgid "Type III Sum Of Squares"
 msgstr "Сума квадратів для типу III"
 
 #: src/language/commands/glm.c:657 src/language/commands/oneway.c:905
-#: src/language/commands/regression.c:934
+#: src/language/commands/regression.c:941
 msgid "Mean Square"
 msgstr "Середнє за квадратами"
 
 #: src/language/commands/glm.c:658 src/language/commands/oneway.c:906
-#: src/language/commands/regression.c:935
+#: src/language/commands/regression.c:942
 #: src/language/commands/t-test-indep.c:262
 msgid "F"
 msgstr "F"
@@ -5677,12 +5681,12 @@ msgstr "Модель"
 msgid "Intercept"
 msgstr "Відрізок"
 
-#: src/language/commands/glm.c:726
+#: src/language/commands/glm.c:724
 msgctxt "statistics"
 msgid "Error"
 msgstr "Помилка"
 
-#: src/language/commands/glm.c:743
+#: src/language/commands/glm.c:741
 msgid "Corrected Total"
 msgstr "Сума виправлених"
 
@@ -5812,36 +5816,36 @@ msgstr "Вхідна програма не містить %s або %s."
 msgid "Input program did not create any variables."
 msgstr "Вхідна програма не створила жодних змінних."
 
-#: src/language/commands/inpt-pgm.c:373
+#: src/language/commands/inpt-pgm.c:374
 msgid "REREAD: Column numbers must be positive finite numbers.  Column set to 1."
 msgstr "REREAD: номери стовпчиків мають бути додатними скінченними числами. Буде використано типове значення номера стовпчика, 1."
 
-#: src/language/commands/jonckheere-terpstra.c:347
+#: src/language/commands/jonckheere-terpstra.c:345
 msgid "Jonckheere-Terpstra Test"
 msgstr "Тест Джонкієра-Терпстра"
 
-#: src/language/commands/jonckheere-terpstra.c:354
+#: src/language/commands/jonckheere-terpstra.c:352
 #, c-format
 msgid "Number of levels in %s"
 msgstr "Кількість рівнів у %s"
 
-#: src/language/commands/jonckheere-terpstra.c:360
+#: src/language/commands/jonckheere-terpstra.c:358
 msgid "Observed J-T Statistic"
 msgstr "Спостережна статистика Дж.-Т."
 
-#: src/language/commands/jonckheere-terpstra.c:361
+#: src/language/commands/jonckheere-terpstra.c:359
 msgid "Mean J-T Statistic"
 msgstr "Середня статистика Дж.-Т."
 
-#: src/language/commands/jonckheere-terpstra.c:362
+#: src/language/commands/jonckheere-terpstra.c:360
 msgid "Std. Deviation of J-T Statistic"
 msgstr "Станд. відхилення статистики Дж.-Т."
 
-#: src/language/commands/jonckheere-terpstra.c:363
+#: src/language/commands/jonckheere-terpstra.c:361
 msgid "Std. J-T Statistic"
 msgstr "Станд. статистика Дж.-Т."
 
-#: src/language/commands/jonckheere-terpstra.c:364
+#: src/language/commands/jonckheere-terpstra.c:362
 #: src/language/commands/ks-one-sample.c:313
 #: src/language/commands/mann-whitney.c:251 src/language/commands/runs.c:328
 #: src/language/commands/wilcoxon.c:273
@@ -5936,7 +5940,7 @@ msgstr "Початкове значення"
 msgid "Variables in the Equation"
 msgstr "Змінні у рівнянні"
 
-#: src/language/commands/logistic.c:1082 src/language/commands/regression.c:804
+#: src/language/commands/logistic.c:1082 src/language/commands/regression.c:807
 msgid "B"
 msgstr "B"
 
@@ -5957,7 +5961,7 @@ msgstr "Exp(B)"
 msgid "%d%% CI for Exp(B)"
 msgstr "%d%% коеф. спряж. для Exp(B)"
 
-#: src/language/commands/logistic.c:1100 src/language/commands/logistic.c:1381
+#: src/language/commands/logistic.c:1100 src/language/commands/logistic.c:1376
 msgid "Step 1"
 msgstr "Крок 1"
 
@@ -5981,7 +5985,7 @@ msgstr "R² Кокса і Снела"
 msgid "Nagelkerke R Square"
 msgstr "R² Наґелькерке"
 
-#: src/language/commands/logistic.c:1217 src/language/commands/logistic.c:1381
+#: src/language/commands/logistic.c:1217 src/language/commands/logistic.c:1376
 msgid "Step"
 msgstr "Крок"
 
@@ -6001,35 +6005,35 @@ msgstr "Пропущені спостереження"
 msgid "Categorical Variables' Codings"
 msgstr "Кодування змінних категорій"
 
-#: src/language/commands/logistic.c:1291
+#: src/language/commands/logistic.c:1288
 msgid "Codings"
 msgstr "Кодування"
 
-#: src/language/commands/logistic.c:1294
+#: src/language/commands/logistic.c:1291
 msgid "Parameter coding"
 msgstr "Кодування параметра"
 
-#: src/language/commands/logistic.c:1302 src/language/commands/mrsets.c:601
+#: src/language/commands/logistic.c:1299 src/language/commands/mrsets.c:601
 msgid "Categories"
 msgstr "Категорії"
 
-#: src/language/commands/logistic.c:1373
+#: src/language/commands/logistic.c:1368
 msgid "Classification Table"
 msgstr "Таблиця класифікації"
 
-#: src/language/commands/logistic.c:1377
+#: src/language/commands/logistic.c:1372
 msgid "Predicted"
 msgstr "Передбачене"
 
-#: src/language/commands/logistic.c:1377
+#: src/language/commands/logistic.c:1372
 msgid "Percentage Correct"
 msgstr "Виправлений відсоток"
 
-#: src/language/commands/logistic.c:1379
+#: src/language/commands/logistic.c:1374
 msgid "Observed"
 msgstr "Спостережне"
 
-#: src/language/commands/logistic.c:1379
+#: src/language/commands/logistic.c:1374
 msgid "Overall Percentage"
 msgstr "Загальний відсоток"
 
@@ -6977,19 +6981,19 @@ msgstr "Середнє гармонійне"
 msgid "Geom. Mean"
 msgstr "Середнє геометричне"
 
-#: src/language/commands/means.c:703
+#: src/language/commands/means.c:704
 msgid "Included"
 msgstr "Включені"
 
-#: src/language/commands/means.c:705 src/language/commands/reliability.c:495
+#: src/language/commands/means.c:706 src/language/commands/reliability.c:495
 msgid "Excluded"
 msgstr "Виключені"
 
-#: src/language/commands/means.c:754
+#: src/language/commands/means.c:755
 msgid "Report"
 msgstr "Звіт"
 
-#: src/language/commands/means.c:837
+#: src/language/commands/means.c:838
 #, c-format
 msgid "The table \"%s\" has no non-empty control variables.  No result for this table will be displayed."
 msgstr "У таблиці «%s» немає непорожніх контрольних змінних. Результатів для цієї таблиці не буде."
@@ -7222,7 +7226,7 @@ msgstr "Сума коефіцієнтів контрасту %zu не дорів
 msgid "ANOVA"
 msgstr "ANOVA"
 
-#: src/language/commands/oneway.c:903 src/language/commands/regression.c:932
+#: src/language/commands/oneway.c:903 src/language/commands/regression.c:939
 msgid "Sum of Squares"
 msgstr "Сума квадратів"
 
@@ -7275,7 +7279,7 @@ msgstr "Тести контрастності"
 msgid "Value of Contrast"
 msgstr "Значення контрастності"
 
-#: src/language/commands/oneway.c:1170 src/language/commands/regression.c:807
+#: src/language/commands/oneway.c:1170 src/language/commands/regression.c:810
 #: src/language/commands/t-test-indep.c:266
 #: src/language/commands/t-test-one-sample.c:74
 #: src/language/commands/t-test-paired.c:252
@@ -7569,85 +7573,85 @@ msgstr "REGRESSION з SAVE ігнорує FILTER. Оброблено буде у
 msgid "The dependent variable is equal to the independent variable. The least squares line is therefore Y=X. Standard errors and related statistics may be meaningless."
 msgstr "Залежна змінна дорівнює незалежній змінній. Тому прямою лінійної регресії буде Y=X. Значення стандартної похибки і пов'язані статистики, ймовірно позбавлені сенсу."
 
-#: src/language/commands/regression.c:683
+#: src/language/commands/regression.c:686
 msgid "No valid data found. This command was skipped."
 msgstr "Не знайдено коректних даних. Команду пропущено."
 
-#: src/language/commands/regression.c:765
+#: src/language/commands/regression.c:768
 #, c-format
 msgid "Model Summary (%s)"
 msgstr "Резюме моделі (%s)"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 #: src/ui/gui/psppire-dialog-action-regression.c:42
 msgid "R"
 msgstr "R"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 msgid "R Square"
 msgstr "R²"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 msgid "Adjusted R Square"
 msgstr "Скориговане R²"
 
-#: src/language/commands/regression.c:771
+#: src/language/commands/regression.c:774
 msgid "Std. Error of the Estimate"
 msgstr "Ст. похибка оцінки"
 
-#: src/language/commands/regression.c:797
+#: src/language/commands/regression.c:800
 #, c-format
 msgid "Coefficients (%s)"
 msgstr "Коефіцієнти (%s)"
 
-#: src/language/commands/regression.c:803
+#: src/language/commands/regression.c:806
 msgid "Unstandardized Coefficients"
 msgstr "Нестандартизовані коефіцієнти"
 
-#: src/language/commands/regression.c:806
+#: src/language/commands/regression.c:809
 msgid "Standardized Coefficients"
 msgstr "Стандартизовані коефіцієнти"
 
-#: src/language/commands/regression.c:806
+#: src/language/commands/regression.c:809
 msgid "Beta"
 msgstr "β"
 
-#: src/language/commands/regression.c:813
+#: src/language/commands/regression.c:816
 #, c-format
 msgid "%g%% Confidence Interval for B"
 msgstr "%g%%-ий довірчий інтервал для B"
 
-#: src/language/commands/regression.c:821
+#: src/language/commands/regression.c:824
 msgid "Collinearity Statistics"
 msgstr "Статистика колінеарності"
 
-#: src/language/commands/regression.c:822
+#: src/language/commands/regression.c:825
 msgid "Tolerance"
 msgstr "Допуск"
 
-#: src/language/commands/regression.c:822
+#: src/language/commands/regression.c:825
 msgid "VIF"
 msgstr "VIF"
 
-#: src/language/commands/regression.c:835
+#: src/language/commands/regression.c:838
 msgid "(Constant)"
 msgstr "(Стала)"
 
-#: src/language/commands/regression.c:928
+#: src/language/commands/regression.c:935
 #, c-format
 msgid "ANOVA (%s)"
 msgstr "ANOVA (%s)"
 
-#: src/language/commands/regression.c:983
+#: src/language/commands/regression.c:990
 #, c-format
 msgid "Coefficient Correlations (%s)"
 msgstr "Кореляції коефіцієнтів (%s)"
 
-#: src/language/commands/regression.c:990
+#: src/language/commands/regression.c:997
 msgid "Models"
 msgstr "Моделі"
 
-#: src/language/commands/regression.c:998
+#: src/language/commands/regression.c:1005
 msgid "Covariances"
 msgstr "Коваріації"
 
@@ -8064,6 +8068,10 @@ msgstr "Додатні різниці"
 #: src/language/commands/sign.c:75 src/language/commands/wilcoxon.c:239
 msgid "Ties"
 msgstr "Збіги"
+
+#: src/language/commands/sort-cases.c:48
+msgid "SORT CASES may not be used after TEMPORARY."
+msgstr "SORT CASES не можна використовувати після TEMPORARY."
 
 #: src/language/commands/sort-criteria.c:90
 #, c-format
@@ -8638,22 +8646,22 @@ msgstr " не відповідає жодній з відомих функцій
 msgid "This argument has type '%s' but '%s' is required."
 msgstr "Цей аргумент належить до типу «%s», а потрібен тип «%s»."
 
-#: src/language/expressions/parse.c:1333
+#: src/language/expressions/parse.c:1334
 #, c-format
 msgid "No function or vector named %s."
 msgstr "Немає функції або вектора з назвою %s."
 
-#: src/language/expressions/parse.c:1411
+#: src/language/expressions/parse.c:1414
 #, c-format
 msgid "%s is a PSPP extension."
 msgstr "%s є розширенням PSPP."
 
-#: src/language/expressions/parse.c:1415
+#: src/language/expressions/parse.c:1418
 #, c-format
 msgid "%s is not available in this version of PSPP."
 msgstr "%s не можна скористатися у цій версії PSPP."
 
-#: src/language/expressions/parse.c:1422
+#: src/language/expressions/parse.c:1425
 #, c-format
 msgid "%s may not appear after %s."
 msgstr "%s не може використовуватися після %s."
@@ -12869,9 +12877,6 @@ msgstr "statistics;analysis;spss;статистика;аналіз;спсс;"
 
 #~ msgid "Scratch variables not allowed here."
 #~ msgstr "Тут не можна використовувати октоторпні змінні."
-
-#~ msgid "The sampling factor must be between 0 and 1 exclusive."
-#~ msgstr "Коефіцієнт поділу на вибірки має належати проміжку від 0 до 1 не включаючи кінців."
 
 #~ msgid "%zu variable(s) cannot be recoded into %zu variable(s).  Specify the same number of variables as source and target variables."
 #~ msgstr "%zu змінних неможливо перекодувати у %zu змінних. Вам слід використовувати однакову кількість початкових змінних і змінних призначення."
