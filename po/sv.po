@@ -6,10 +6,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: pspp 2.1.3\n"
+"Project-Id-Version: pspp 2.1.4\n"
 "Report-Msgid-Bugs-To: pspp-dev@gnu.org\n"
-"POT-Creation-Date: 2026-10-23 09:42-0700\n"
-"PO-Revision-Date: 2026-10-24 13:57+0200\n"
+"POT-Creation-Date: 2026-11-29 15:14-0800\n"
+"PO-Revision-Date: 2026-12-01 02:31+0100\n"
 "Last-Translator: Arve Eriksson <arve.eriksson@startmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -669,7 +669,7 @@ msgstr "Strängvariabeln %s med bredden %d är inte kompatibel med formatet %s. 
 msgid "String variable with width %d is not compatible with format %s.  Use format %s instead."
 msgstr "Strängvariabel med bredden %d är inte kompatibel med formatet %s. Använd formatet %s i stället."
 
-#: src/data/format.c:1159 src/language/command.def:101
+#: src/data/format.c:1159 src/language/command.def:103
 #: src/ui/gui/var-type-dialog.ui:48
 msgid "Numeric"
 msgstr "Numerisk"
@@ -698,28 +698,28 @@ msgstr "Dollar"
 msgid "Custom"
 msgstr "Egen"
 
-#: src/data/format.c:1198 src/language/command.def:106
+#: src/data/format.c:1198 src/language/command.def:108
 #: src/ui/gui/var-type-dialog.ui:167
 msgid "String"
 msgstr "Sträng"
 
-#: src/data/gnumeric-reader.c:649 src/data/ods-reader.c:612
+#: src/data/gnumeric-reader.c:649 src/data/ods-reader.c:614
 #, c-format
 msgid "Cannot convert the value in the spreadsheet cell %s to format (%s): %s"
 msgstr "Kan inte konvertera värdet i kalkylarkscellen %s till formatet (%s): %s"
 
-#: src/data/gnumeric-reader.c:673 src/data/ods-reader.c:683
+#: src/data/gnumeric-reader.c:673 src/data/ods-reader.c:685
 #, c-format
 msgid "There was a problem whilst reading the %s file `%s' (near line %d): `%s'"
 msgstr "Ett problem uppstod vid läsning av %s-filen ”%s” (nära rad %d): ”%s”"
 
-#: src/data/gnumeric-reader.c:703 src/data/ods-reader.c:722
+#: src/data/gnumeric-reader.c:703 src/data/ods-reader.c:724
 #, c-format
 msgid "Invalid cell range `%s'"
 msgstr "Ogiltigt cellintervall ”%s”"
 
-#: src/data/gnumeric-reader.c:873 src/data/ods-reader.c:744
-#: src/data/ods-reader.c:868
+#: src/data/gnumeric-reader.c:873 src/data/ods-reader.c:746
+#: src/data/ods-reader.c:870
 #, c-format
 msgid "Selected sheet or range of spreadsheet `%s' is empty."
 msgstr "Det markerade arket eller intervallet i kalkylarket ”%s” är tomt."
@@ -809,47 +809,47 @@ msgstr "Fel vid öppning av ”%s” för skrivning som metadatafil: %s."
 msgid "Internal error creating xmlTextWriter.  Please report this to %s."
 msgstr "Internt fel när xmlTextWriter skapades. Rapportera detta till %s."
 
-#: src/data/make-file.c:217
+#: src/data/make-file.c:219
 #, c-format
 msgid "Opening %s for writing: %s."
 msgstr "Öppnar %s för skrivning: %s."
 
-#: src/data/make-file.c:228
+#: src/data/make-file.c:230
 #, c-format
 msgid "Opening stream for %s: %s."
 msgstr "Öppnar ström för %s: %s."
 
-#: src/data/make-file.c:260
+#: src/data/make-file.c:262
 #, c-format
 msgid "Creating temporary file to replace %s: %s."
 msgstr "Skapar en tillfällig fil för att ersätta %s: %s."
 
-#: src/data/make-file.c:277
+#: src/data/make-file.c:279
 #, c-format
 msgid "Creating temporary file %s: %s."
 msgstr "Skapar den tillfälliga filen %s: %s."
 
-#: src/data/make-file.c:289
+#: src/data/make-file.c:291
 #, c-format
 msgid "Opening stream for temporary file %s: %s."
 msgstr "Öppnar strömen för den tillfälliga filen %s: %s."
 
-#: src/data/make-file.c:326
+#: src/data/make-file.c:328
 #, c-format
 msgid "Replacing %s by %s: %s."
 msgstr "Ersätter %s med %s: %s."
 
-#: src/data/make-file.c:354
+#: src/data/make-file.c:356
 #, c-format
 msgid "Removing %s: %s."
 msgstr "Tar bort %s: %s."
 
-#: src/data/ods-reader.c:1064
+#: src/data/ods-reader.c:1066
 #, c-format
 msgid "Cannot open %s as a OpenDocument file: %s"
 msgstr "Kan inte öppna %s som en OpenDocument-fil: %s"
 
-#: src/data/ods-reader.c:1073
+#: src/data/ods-reader.c:1075
 #, c-format
 msgid "%s is not an OpenDocument file."
 msgstr "%s är inte en OpenDocument-fil."
@@ -2075,14 +2075,14 @@ msgstr "N fall"
 #: src/language/commands/correlations.c:149
 #: src/language/commands/crosstabs.c:1069
 #: src/language/commands/descriptives.c:1011
-#: src/language/commands/examine.c:912 src/language/commands/frequencies.c:1328
+#: src/language/commands/examine.c:921 src/language/commands/frequencies.c:1328
 #: src/language/commands/friedman.c:251
-#: src/language/commands/jonckheere-terpstra.c:359
-#: src/language/commands/kruskal-wallis.c:266
+#: src/language/commands/jonckheere-terpstra.c:357
+#: src/language/commands/kruskal-wallis.c:262
 #: src/language/commands/ks-one-sample.c:279
 #: src/language/commands/logistic.c:1242
 #: src/language/commands/mann-whitney.c:185 src/language/commands/mcnemar.c:235
-#: src/language/commands/means-calc.c:439 src/language/commands/means.c:711
+#: src/language/commands/means-calc.c:439 src/language/commands/means.c:712
 #: src/language/commands/median.c:351 src/language/commands/npar-summary.c:107
 #: src/language/commands/oneway.c:981 src/language/commands/reliability.c:491
 #: src/language/commands/sign.c:69 src/language/commands/sign.c:70
@@ -2095,284 +2095,284 @@ msgid "N"
 msgstr "N"
 
 #: src/language/command.def:36
-msgid "New File"
-msgstr "Ny fil"
-
-#: src/language/command.def:37
 msgid "Output Modify"
 msgstr "Ändra utdata"
 
-#: src/language/command.def:38
+#: src/language/command.def:37
 msgid "Permissions"
 msgstr "Behörigheter"
 
-#: src/language/command.def:39
+#: src/language/command.def:38
 msgid "Preserve"
 msgstr "Bevara"
 
-#: src/language/command.def:40 src/language/command.def:41
+#: src/language/command.def:39 src/language/command.def:40
 msgid "Quit"
 msgstr "Avsluta"
 
-#: src/language/command.def:42
+#: src/language/command.def:41
 msgid "Restore"
 msgstr "Återställ"
 
-#: src/language/command.def:43
+#: src/language/command.def:42
 msgid "Set"
 msgstr "Sätt"
 
-#: src/language/command.def:44
+#: src/language/command.def:43
 msgid "Show"
 msgstr "Visa"
 
-#: src/language/command.def:45
+#: src/language/command.def:44
 msgid "Subtitle"
 msgstr "Undertitel"
 
-#: src/language/command.def:46
+#: src/language/command.def:45
 msgid "Sysfile Info"
 msgstr "Sysfilinfo"
 
-#: src/language/command.def:47 src/output/output-item.c:737
+#: src/language/command.def:46 src/output/output-item.c:737
 msgid "Title"
 msgstr "Titel"
 
-#: src/language/command.def:50
+#: src/language/command.def:49
+msgid "New File"
+msgstr "Ny fil"
+
+#: src/language/command.def:52
 msgid "Add Files"
 msgstr "Lägg till filer"
 
-#: src/language/command.def:52 src/language/commands/list.c:81
+#: src/language/command.def:54 src/language/commands/list.c:81
 msgid "Data List"
 msgstr "Datalista"
 
-#: src/language/command.def:53
+#: src/language/command.def:55
 msgid "Get"
 msgstr "Hämta"
 
-#: src/language/command.def:54
+#: src/language/command.def:56
 msgid "Get Data"
 msgstr "Hämta data"
 
-#: src/language/command.def:55
+#: src/language/command.def:57
 msgid "Import"
 msgstr "Importera"
 
-#: src/language/command.def:56
+#: src/language/command.def:58
 msgid "Input Program"
 msgstr "Indataprogram"
 
-#: src/language/command.def:57
+#: src/language/command.def:59
 msgid "Match Files"
 msgstr "Matcha filer"
 
-#: src/language/command.def:58
+#: src/language/command.def:60
 msgid "Matrix Data"
 msgstr "Matrisdata"
 
-#: src/language/command.def:59
+#: src/language/command.def:61
 msgid "Update"
 msgstr "Uppdatera"
 
-#: src/language/command.def:60
+#: src/language/command.def:62
 msgid "Dataset Activate"
 msgstr "Aktivera dataset"
 
-#: src/language/command.def:61
+#: src/language/command.def:63
 msgid "Dataset Declare"
 msgstr "Deklarera dataset"
 
-#: src/language/command.def:62
+#: src/language/command.def:64
 msgid "Dataset Close"
 msgstr "Stäng dataset"
 
-#: src/language/command.def:63
+#: src/language/command.def:65
 msgid "Dataset Copy"
 msgstr "Kopiera dataset"
 
-#: src/language/command.def:64
+#: src/language/command.def:66
 msgid "Dataset Name"
 msgstr "Namnge dataset"
 
-#: src/language/command.def:65
+#: src/language/command.def:67
 msgid "Dataset Display"
 msgstr "Visa dataset"
 
-#: src/language/command.def:66
+#: src/language/command.def:68
 msgid "Matrix"
 msgstr "Matris"
 
-#: src/language/command.def:67
+#: src/language/command.def:69
 msgid "Matrix Convert"
 msgstr "Konvertera matris"
 
-#: src/language/command.def:70
+#: src/language/command.def:72
 msgid "Add Value Labels"
 msgstr "Lägg till värdeetiketter"
 
-#: src/language/command.def:71
+#: src/language/command.def:73
 msgid "Add Document"
 msgstr "Lägg till dokument"
 
-#: src/language/command.def:72
+#: src/language/command.def:74
 msgid "Apply Dictionary"
 msgstr "Tillämpa ordbok"
 
-#: src/language/command.def:73
+#: src/language/command.def:75
 msgid "Datafile Attribute"
 msgstr "Datafilsattribut"
 
-#: src/language/command.def:74 src/ui/gui/examine.ui:317
+#: src/language/command.def:76 src/ui/gui/examine.ui:317
 #: src/ui/gui/factor.ui:444 src/ui/gui/histogram.ui:146 src/ui/gui/roc.ui:329
 msgid "Display"
 msgstr "Visa"
 
-#: src/language/command.def:75
+#: src/language/command.def:77
 msgid "Display Variable Sets"
 msgstr "Visa variabeluppsättningar"
 
-#: src/language/command.def:76 src/language/commands/sys-file-info.c:529
+#: src/language/command.def:78 src/language/commands/sys-file-info.c:529
 msgid "Document"
 msgstr "Dokument"
 
-#: src/language/command.def:77
+#: src/language/command.def:79
 msgid "Drop Documents"
 msgstr "Ta bort dokument"
 
-#: src/language/command.def:78
+#: src/language/command.def:80
 msgid "Formats"
 msgstr "Format"
 
-#: src/language/command.def:79
+#: src/language/command.def:81
 msgid "Leave"
 msgstr "Lämna"
 
-#: src/language/command.def:80 src/language/commands/sys-file-info.c:565
+#: src/language/command.def:82 src/language/commands/sys-file-info.c:565
 #: src/ui/gui/psppire-var-info.c:53 src/ui/gui/psppire-var-sheet-header.c:73
 #: src/ui/gui/missing-val-dialog.c:380 src/ui/gui/examine.ui:498
 #: src/ui/gui/t-test.ui:104
 msgid "Missing Values"
 msgstr "Saknade värden"
 
-#: src/language/command.def:81 src/language/commands/mrsets.c:576
+#: src/language/command.def:83 src/language/commands/mrsets.c:576
 msgid "Multiple Response Sets"
 msgstr "Multipla svarsuppsättningar"
 
-#: src/language/command.def:82
+#: src/language/command.def:84
 msgid "Print Formats"
 msgstr "Utskriftsformat"
 
-#: src/language/command.def:83 src/ui/gui/split-file.ui:25
+#: src/language/command.def:85 src/ui/gui/split-file.ui:25
 msgid "Split File"
 msgstr "Dela upp fil"
 
-#: src/language/command.def:84 src/language/commands/sys-file-info.c:670
+#: src/language/command.def:86 src/language/commands/sys-file-info.c:670
 #: src/ui/gui/psppire-var-info.c:54 src/ui/gui/psppire-var-sheet-header.c:70
 #: src/ui/gui/val-labs-dialog.c:489 src/ui/gui/val-labs-dialog.ui:194
 msgid "Value Labels"
 msgstr "Värdeetiketter"
 
-#: src/language/command.def:85
+#: src/language/command.def:87
 msgid "Variable Alignment"
 msgstr "Variabeljustering"
 
-#: src/language/command.def:86
+#: src/language/command.def:88
 msgid "Variable Attribute"
 msgstr "Variabelattribut"
 
-#: src/language/command.def:87
+#: src/language/command.def:89
 msgid "Variable Labels"
 msgstr "Variabeletiketter"
 
-#: src/language/command.def:88
+#: src/language/command.def:90
 msgid "Variable Level"
 msgstr "Variabelnivå"
 
-#: src/language/command.def:89
+#: src/language/command.def:91
 msgid "Variable Role"
 msgstr "Variabelroll"
 
-#: src/language/command.def:90
+#: src/language/command.def:92
 msgid "Variable Width"
 msgstr "Variabelbredd"
 
-#: src/language/command.def:91
+#: src/language/command.def:93
 msgid "Vector"
 msgstr "Vektor"
 
-#: src/language/command.def:92 src/language/commands/sys-file-info.c:231
+#: src/language/command.def:94 src/language/commands/sys-file-info.c:231
 msgid "Weight"
 msgstr "Vikt"
 
-#: src/language/command.def:93
+#: src/language/command.def:95
 msgid "Write Formats"
 msgstr "Skrivformat"
 
-#: src/language/command.def:96
+#: src/language/command.def:98
 msgid "Break"
 msgstr "Bryt"
 
-#: src/language/command.def:97
+#: src/language/command.def:99
 msgid "Compute"
 msgstr "Beräkna"
 
-#: src/language/command.def:98
+#: src/language/command.def:100
 msgid "Do If"
 msgstr "Gör om"
 
-#: src/language/command.def:99
+#: src/language/command.def:101
 msgid "If"
 msgstr "Om"
 
-#: src/language/command.def:100
+#: src/language/command.def:102
 msgid "Loop"
 msgstr "Slinga"
 
-#: src/language/command.def:102
+#: src/language/command.def:104
 msgid "Print Eject"
 msgstr "Sidmatning"
 
-#: src/language/command.def:103
+#: src/language/command.def:105
 msgid "Print Space"
 msgstr "Skriv blanksteg"
 
-#: src/language/command.def:104
+#: src/language/command.def:106
 msgid "Print"
 msgstr "Skriv ut"
 
-#: src/language/command.def:105
+#: src/language/command.def:107
 msgid "Recode"
 msgstr "Omkoda"
 
-#: src/language/command.def:107
+#: src/language/command.def:109
 msgid "Write"
 msgstr "Skriv"
 
-#: src/language/command.def:108
+#: src/language/command.def:110
 msgid "XExport"
 msgstr "XExport"
 
-#: src/language/command.def:109
+#: src/language/command.def:111
 msgid "XSave"
 msgstr "XSave"
 
-#: src/language/command.def:112
+#: src/language/command.def:114
 msgid "Select If"
 msgstr "Markera om"
 
-#: src/language/command.def:115
+#: src/language/command.def:117
 msgid "Aggregate"
 msgstr "Aggregera"
 
-#: src/language/command.def:116
+#: src/language/command.def:118
 msgid "Autorecode"
 msgstr "Autoomkoda"
 
-#: src/language/command.def:117
+#: src/language/command.def:119
 msgid "Begin Data"
 msgstr "Inled data"
 
-#: src/language/command.def:118 src/language/commands/crosstabs.c:73
+#: src/language/command.def:120 src/language/commands/crosstabs.c:73
 #: src/language/commands/crosstabs.c:939 src/language/commands/ctables.c:330
 #: src/language/commands/frequencies.c:1230 src/language/commands/graph.c:204
 #: src/language/commands/quick-cluster.c:705
@@ -2381,120 +2381,120 @@ msgstr "Inled data"
 msgid "Count"
 msgstr "Antal"
 
-#: src/language/command.def:119 src/ui/gui/crosstabs.ui:99
+#: src/language/command.def:121 src/ui/gui/crosstabs.ui:99
 msgid "Crosstabs"
 msgstr "Korstabeller"
 
-#: src/language/command.def:120
+#: src/language/command.def:122
 msgid "Ctables"
 msgstr "C-tabeller"
 
-#: src/language/command.def:121 src/language/commands/correlations.c:120
+#: src/language/command.def:123 src/language/commands/correlations.c:120
 msgid "Correlations"
 msgstr "Korrelationer"
 
-#: src/language/command.def:122
+#: src/language/command.def:124
 msgid "Delete Variables"
 msgstr "Ta bort variabler"
 
-#: src/language/command.def:123 src/language/commands/examine.c:722
+#: src/language/command.def:125 src/language/commands/examine.c:731
 #: src/language/commands/oneway.c:974 src/ui/gui/descriptives.ui:25
 msgid "Descriptives"
 msgstr "Beskrivande statistik"
 
-#: src/language/command.def:124
+#: src/language/command.def:126
 msgid "Examine"
 msgstr "Undersök"
 
-#: src/language/command.def:125
+#: src/language/command.def:127
 msgid "Execute"
 msgstr "Utför"
 
-#: src/language/command.def:126
+#: src/language/command.def:128
 msgid "Export"
 msgstr "Exportera"
 
-#: src/language/command.def:127 src/language/commands/factor.c:1559
+#: src/language/command.def:129 src/language/commands/factor.c:1559
 #: src/language/commands/factor.c:1638 src/language/commands/factor.c:1700
 msgid "Factor"
 msgstr "Faktor"
 
-#: src/language/command.def:128
+#: src/language/command.def:130
 msgid "Filter"
 msgstr "Filter"
 
-#: src/language/command.def:129
+#: src/language/command.def:131
 msgid "Flip"
 msgstr "Växla"
 
-#: src/language/command.def:130 src/language/commands/chisquare.c:235
+#: src/language/command.def:132 src/language/commands/chisquare.c:235
 #: src/language/commands/cochran.c:150 src/language/commands/median.c:305
 #: src/language/commands/sign.c:66 src/ui/gui/frequencies.ui:675
 msgid "Frequencies"
 msgstr "Frekvenser"
 
-#: src/language/command.def:131
+#: src/language/command.def:133
 msgid "GLM"
 msgstr "GLM"
 
-#: src/language/command.def:132
+#: src/language/command.def:134
 msgid "Graph"
 msgstr "Graf"
 
-#: src/language/command.def:133
+#: src/language/command.def:135
 msgid "List"
 msgstr "Lista"
 
-#: src/language/command.def:134 src/ui/gui/logistic.ui:219
+#: src/language/command.def:136 src/ui/gui/logistic.ui:219
 msgid "Logistic Regression"
 msgstr "Logistisk regression"
 
-#: src/language/command.def:135 src/ui/gui/means.ui:25
+#: src/language/command.def:137 src/ui/gui/means.ui:25
 msgid "Means"
 msgstr "Medelvärden"
 
-#: src/language/command.def:136
+#: src/language/command.def:138
 msgid "Nonparametric Tests"
 msgstr "Ickeparametriska tester"
 
-#: src/language/command.def:137
+#: src/language/command.def:139
 msgid "Oneway"
 msgstr "Envägs"
 
-#: src/language/command.def:138
+#: src/language/command.def:140
 msgid "Pearson Correlations"
 msgstr "Pearson-korrelationer"
 
-#: src/language/command.def:139
+#: src/language/command.def:141
 msgid "Quick Cluster"
 msgstr "Snabb klusteranalys"
 
-#: src/language/command.def:140
+#: src/language/command.def:142
 msgid "Rank"
 msgstr "Rankning"
 
-#: src/language/command.def:141 src/language/commands/regression.c:939
+#: src/language/command.def:143 src/language/commands/regression.c:946
 #: src/ui/gui/regression.ui:20
 msgid "Regression"
 msgstr "Regression"
 
-#: src/language/command.def:142
+#: src/language/command.def:144
 msgid "Reliability"
 msgstr "Reliabilitet"
 
-#: src/language/command.def:143
+#: src/language/command.def:145
 msgid "Rename Variables"
 msgstr "Döp om variabler"
 
-#: src/language/command.def:144
+#: src/language/command.def:146
 msgid "ROC"
 msgstr "ROC"
 
-#: src/language/command.def:145 src/ui/gui/var-type-dialog.ui:293
+#: src/language/command.def:147 src/ui/gui/var-type-dialog.ui:293
 msgid "Sample"
 msgstr "Urval"
 
-#: src/language/command.def:146
+#: src/language/command.def:148
 #: src/ui/gui/psppire-dialog-action-aggregate.c:211
 #: src/ui/gui/psppire-data-window.c:494 src/ui/gui/psppire-data-window.c:498
 #: src/ui/gui/psppire-output-window.c:315
@@ -2503,59 +2503,59 @@ msgstr "Urval"
 msgid "Save"
 msgstr "Spara"
 
-#: src/language/command.def:147
+#: src/language/command.def:149
 msgid "Save Data Collection"
 msgstr "Spara datainsamling"
 
-#: src/language/command.def:148
+#: src/language/command.def:150
 msgid "Save Translate"
 msgstr "Spara översättning"
 
-#: src/language/command.def:149 src/ui/gui/sort.ui:25
+#: src/language/command.def:151 src/ui/gui/sort.ui:25
 msgid "Sort Cases"
 msgstr "Sortera fall"
 
-#: src/language/command.def:150
+#: src/language/command.def:152
 msgid "Sort Variables"
 msgstr "Sortera variabler"
 
-#: src/language/command.def:151
+#: src/language/command.def:153
 msgid "T-Test"
 msgstr "T-test"
 
-#: src/language/command.def:152
+#: src/language/command.def:154
 msgid "Temporary"
 msgstr "Tillfällig"
 
-#: src/language/command.def:153
+#: src/language/command.def:155
 msgid "Use"
 msgstr "Använd"
 
-#: src/language/command.def:156
+#: src/language/command.def:158
 msgid "End Case"
 msgstr "Avsluta fall"
 
-#: src/language/command.def:157
+#: src/language/command.def:159
 msgid "End File"
 msgstr "Avsluta fil"
 
-#: src/language/command.def:158
+#: src/language/command.def:160
 msgid "Reread"
 msgstr "Läs om"
 
-#: src/language/command.def:161
+#: src/language/command.def:163
 msgid "Else If"
 msgstr "Annars om"
 
-#: src/language/command.def:162
+#: src/language/command.def:164
 msgid "Else"
 msgstr "Annars"
 
-#: src/language/command.def:163
+#: src/language/command.def:165
 msgid "End If"
 msgstr "Avsluta om"
 
-#: src/language/command.def:164
+#: src/language/command.def:166
 msgid "End Loop"
 msgstr "Avsluta slinga"
 
@@ -3316,7 +3316,7 @@ msgid "Mean average"
 msgstr "Medelvärde"
 
 #: src/language/commands/aggregate.h:36 src/language/commands/ctables.c:373
-#: src/language/commands/examine.c:736 src/language/commands/frequencies.c:99
+#: src/language/commands/examine.c:745 src/language/commands/frequencies.c:99
 #: src/language/commands/means-calc.c:442 src/language/commands/median.c:352
 #: src/ui/gui/psppire-dialog-action-frequencies.c:52
 msgid "Median"
@@ -3495,32 +3495,32 @@ msgstr "Binomialt test"
 #: src/language/commands/crosstabs.c:1504
 #: src/language/commands/crosstabs.c:1548 src/language/commands/ctables.c:4598
 #: src/language/commands/descriptives.c:1009
-#: src/language/commands/examine.c:591 src/language/commands/examine.c:728
-#: src/language/commands/examine.c:823 src/language/commands/examine.c:911
+#: src/language/commands/examine.c:591 src/language/commands/examine.c:737
+#: src/language/commands/examine.c:832 src/language/commands/examine.c:920
 #: src/language/commands/factor.c:1616 src/language/commands/factor.c:1739
 #: src/language/commands/factor.c:1769 src/language/commands/factor.c:1933
 #: src/language/commands/factor.c:1967 src/language/commands/frequencies.c:278
 #: src/language/commands/frequencies.c:1315
 #: src/language/commands/frequencies.c:1326
 #: src/language/commands/friedman.c:250 src/language/commands/glm.c:652
-#: src/language/commands/jonckheere-terpstra.c:351
-#: src/language/commands/kruskal-wallis.c:265
-#: src/language/commands/kruskal-wallis.c:313
+#: src/language/commands/jonckheere-terpstra.c:349
+#: src/language/commands/kruskal-wallis.c:261
+#: src/language/commands/kruskal-wallis.c:309
 #: src/language/commands/ks-one-sample.c:278
 #: src/language/commands/logistic.c:1081 src/language/commands/logistic.c:1211
 #: src/language/commands/logistic.c:1241
 #: src/language/commands/mann-whitney.c:184
 #: src/language/commands/mann-whitney.c:247 src/language/commands/mcnemar.c:234
-#: src/language/commands/means.c:757 src/language/commands/means.c:810
+#: src/language/commands/means.c:758 src/language/commands/means.c:811
 #: src/language/commands/median.c:315 src/language/commands/median.c:350
 #: src/language/commands/npar-summary.c:106 src/language/commands/oneway.c:902
 #: src/language/commands/oneway.c:980 src/language/commands/oneway.c:1079
 #: src/language/commands/oneway.c:1167 src/language/commands/oneway.c:1299
 #: src/language/commands/quick-cluster.c:704
-#: src/language/commands/regression.c:769
-#: src/language/commands/regression.c:801
-#: src/language/commands/regression.c:931
-#: src/language/commands/regression.c:997
+#: src/language/commands/regression.c:772
+#: src/language/commands/regression.c:804
+#: src/language/commands/regression.c:938
+#: src/language/commands/regression.c:1004
 #: src/language/commands/reliability.c:490
 #: src/language/commands/reliability.c:531
 #: src/language/commands/reliability.c:584
@@ -3579,13 +3579,13 @@ msgstr "Grupp 2"
 #: src/language/commands/binomial.c:196 src/language/commands/chisquare.c:223
 #: src/language/commands/chisquare.c:257 src/language/commands/crosstabs.c:1074
 #: src/language/commands/crosstabs.c:1357 src/language/commands/ctables.c:4281
-#: src/language/commands/examine.c:916 src/language/commands/factor.c:1617
-#: src/language/commands/frequencies.c:320 src/language/commands/glm.c:735
-#: src/language/commands/kruskal-wallis.c:301
+#: src/language/commands/examine.c:925 src/language/commands/factor.c:1617
+#: src/language/commands/frequencies.c:320 src/language/commands/glm.c:733
+#: src/language/commands/kruskal-wallis.c:297
 #: src/language/commands/logistic.c:1247
-#: src/language/commands/mann-whitney.c:197 src/language/commands/means.c:707
+#: src/language/commands/mann-whitney.c:197 src/language/commands/means.c:708
 #: src/language/commands/oneway.c:911 src/language/commands/oneway.c:1001
-#: src/language/commands/regression.c:939
+#: src/language/commands/regression.c:946
 #: src/language/commands/reliability.c:496 src/language/commands/sign.c:75
 #: src/language/commands/wilcoxon.c:239
 #: src/ui/gui/psppire-dialog-action-crosstabs.c:93
@@ -3598,14 +3598,14 @@ msgstr "Totalt"
 #: src/language/commands/descriptives.c:605 src/language/commands/factor.c:1520
 #: src/language/commands/factor.c:1563 src/language/commands/factor.c:1721
 #: src/language/commands/factor.c:1939 src/language/commands/frequencies.c:1319
-#: src/language/commands/kruskal-wallis.c:270
-#: src/language/commands/kruskal-wallis.c:319
+#: src/language/commands/kruskal-wallis.c:266
+#: src/language/commands/kruskal-wallis.c:315
 #: src/language/commands/ks-one-sample.c:316 src/language/commands/list.c:85
 #: src/language/commands/logistic.c:1098
-#: src/language/commands/mann-whitney.c:254 src/language/commands/means.c:719
-#: src/language/commands/means.c:799 src/language/commands/median.c:358
+#: src/language/commands/mann-whitney.c:254 src/language/commands/means.c:720
+#: src/language/commands/means.c:800 src/language/commands/median.c:358
 #: src/language/commands/oneway.c:914 src/language/commands/oneway.c:1086
-#: src/language/commands/regression.c:826
+#: src/language/commands/regression.c:829
 #: src/language/commands/reliability.c:538
 #: src/language/commands/sys-file-info.c:219
 #: src/language/commands/sys-file-info.c:546
@@ -3633,7 +3633,7 @@ msgid "Expected N"
 msgstr "Förväntade N"
 
 #: src/language/commands/chisquare.c:186 src/language/commands/chisquare.c:243
-#: src/language/commands/crosstabs.c:78 src/language/commands/regression.c:939
+#: src/language/commands/crosstabs.c:78 src/language/commands/regression.c:946
 #: src/ui/gui/psppire-dialog-action-crosstabs.c:95
 msgid "Residual"
 msgstr "Residual"
@@ -3642,7 +3642,7 @@ msgstr "Residual"
 #: src/language/commands/cochran.c:185 src/language/commands/crosstabs.c:1436
 #: src/language/commands/crosstabs.c:1457
 #: src/language/commands/crosstabs.c:1496
-#: src/language/commands/crosstabs.c:1542 src/language/commands/examine.c:828
+#: src/language/commands/crosstabs.c:1542 src/language/commands/examine.c:837
 #: src/language/commands/reliability.c:600
 #: src/language/commands/reliability.c:603
 #: src/language/commands/split-file.c:90 src/language/commands/split-file.c:91
@@ -3656,7 +3656,7 @@ msgstr "Värde"
 #: src/language/commands/data-parser.c:775
 #: src/language/commands/descriptives.c:1022
 #: src/language/commands/friedman.c:226
-#: src/language/commands/jonckheere-terpstra.c:367
+#: src/language/commands/jonckheere-terpstra.c:365
 #: src/language/commands/matrix.c:6094 src/language/commands/matrix.c:8582
 #: src/language/commands/npar-summary.c:113 src/language/commands/print.c:454
 #: src/language/commands/quick-cluster.c:546 src/language/commands/runs.c:331
@@ -3669,7 +3669,7 @@ msgstr "Variabel"
 
 #: src/language/commands/chisquare.c:320 src/language/commands/cochran.c:181
 #: src/language/commands/friedman.c:246
-#: src/language/commands/kruskal-wallis.c:311
+#: src/language/commands/kruskal-wallis.c:307
 #: src/language/commands/mann-whitney.c:244 src/language/commands/mcnemar.c:231
 #: src/language/commands/median.c:347 src/language/commands/sign.c:100
 #: src/language/commands/wilcoxon.c:268
@@ -3683,10 +3683,10 @@ msgstr "Chi-kvadrat"
 #: src/language/commands/chisquare.c:324 src/language/commands/cochran.c:191
 #: src/language/commands/crosstabs.c:1437 src/language/commands/examine.c:662
 #: src/language/commands/factor.c:1972 src/language/commands/friedman.c:257
-#: src/language/commands/glm.c:656 src/language/commands/kruskal-wallis.c:315
+#: src/language/commands/glm.c:656 src/language/commands/kruskal-wallis.c:311
 #: src/language/commands/logistic.c:1085 src/language/commands/median.c:354
 #: src/language/commands/oneway.c:904 src/language/commands/oneway.c:1171
-#: src/language/commands/regression.c:933
+#: src/language/commands/regression.c:940
 #: src/language/commands/t-test-indep.c:267
 #: src/language/commands/t-test-one-sample.c:75
 #: src/language/commands/t-test-paired.c:253
@@ -3695,7 +3695,7 @@ msgstr "fg"
 
 #: src/language/commands/chisquare.c:325 src/language/commands/cochran.c:192
 #: src/language/commands/friedman.c:258
-#: src/language/commands/kruskal-wallis.c:316
+#: src/language/commands/kruskal-wallis.c:312
 #: src/language/commands/median.c:355
 msgid "Asymp. Sig."
 msgstr "Asymp. sig."
@@ -3803,7 +3803,7 @@ msgid "Descriptive Statistics"
 msgstr "Deskriptiv statistik"
 
 #: src/language/commands/correlations.c:89 src/language/commands/ctables.c:372
-#: src/language/commands/descriptives.c:111 src/language/commands/examine.c:728
+#: src/language/commands/descriptives.c:111 src/language/commands/examine.c:737
 #: src/language/commands/factor.c:1934 src/language/commands/frequencies.c:97
 #: src/language/commands/graph.c:210 src/language/commands/ks-one-sample.c:290
 #: src/language/commands/means-calc.c:438
@@ -3819,7 +3819,7 @@ msgstr "Deskriptiv statistik"
 msgid "Mean"
 msgstr "Medelvärde"
 
-#: src/language/commands/correlations.c:90 src/language/commands/examine.c:737
+#: src/language/commands/correlations.c:90 src/language/commands/examine.c:746
 #: src/language/commands/factor.c:1935
 #: src/language/commands/ks-one-sample.c:290
 #: src/language/commands/means-calc.c:440
@@ -3923,21 +3923,21 @@ msgstr "%s måste anges innan %s."
 msgid "Summary"
 msgstr "Sammanfattning"
 
-#: src/language/commands/crosstabs.c:1070 src/language/commands/examine.c:913
+#: src/language/commands/crosstabs.c:1070 src/language/commands/examine.c:922
 #: src/language/commands/frequencies.c:280
 #: src/language/commands/frequencies.c:1230
-#: src/language/commands/logistic.c:1243 src/language/commands/means.c:714
+#: src/language/commands/logistic.c:1243 src/language/commands/means.c:715
 #: src/language/commands/reliability.c:492
 msgid "Percent"
 msgstr "Procent"
 
-#: src/language/commands/crosstabs.c:1073 src/language/commands/examine.c:915
-#: src/language/commands/means.c:698 src/language/commands/reliability.c:495
+#: src/language/commands/crosstabs.c:1073 src/language/commands/examine.c:924
+#: src/language/commands/means.c:699 src/language/commands/reliability.c:495
 #: src/language/commands/sys-file-info.c:222
 msgid "Cases"
 msgstr "Fall"
 
-#: src/language/commands/crosstabs.c:1074 src/language/commands/examine.c:915
+#: src/language/commands/crosstabs.c:1074 src/language/commands/examine.c:924
 #: src/language/commands/frequencies.c:297
 #: src/language/commands/frequencies.c:1330
 #: src/language/commands/quick-cluster.c:724
@@ -3946,7 +3946,7 @@ msgid "Valid"
 msgstr "Giltiga"
 
 #: src/language/commands/crosstabs.c:1074 src/language/commands/ctables.c:375
-#: src/language/commands/examine.c:915 src/language/commands/frequencies.c:312
+#: src/language/commands/examine.c:924 src/language/commands/frequencies.c:312
 #: src/language/commands/frequencies.c:1331
 msgid "Missing"
 msgstr "Saknade"
@@ -4330,7 +4330,7 @@ msgid "Unweighted Column Total N %"
 msgstr "Oviktad kolumn total N %"
 
 #: src/language/commands/ctables.c:371 src/language/commands/descriptives.c:121
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:109
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:109
 #: src/language/commands/graph.c:212 src/language/commands/ks-one-sample.c:285
 #: src/language/commands/means-calc.c:448
 #: src/language/commands/npar-summary.c:110 src/language/commands/oneway.c:990
@@ -4348,7 +4348,7 @@ msgid "Unweighted Median"
 msgstr "Oviktad median"
 
 #: src/language/commands/ctables.c:374 src/language/commands/descriptives.c:120
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:108
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:108
 #: src/language/commands/graph.c:213 src/language/commands/ks-one-sample.c:285
 #: src/language/commands/means-calc.c:447
 #: src/language/commands/npar-summary.c:110 src/language/commands/oneway.c:990
@@ -4371,7 +4371,7 @@ msgid "Unweighted Mode"
 msgstr "Oviktat modus"
 
 #: src/language/commands/ctables.c:378 src/language/commands/descriptives.c:119
-#: src/language/commands/examine.c:737 src/language/commands/frequencies.c:107
+#: src/language/commands/examine.c:746 src/language/commands/frequencies.c:107
 #: src/language/commands/means-calc.c:449
 #: src/ui/gui/psppire-dialog-action-descriptives.c:43
 #: src/ui/gui/psppire-dialog-action-frequencies.c:48
@@ -4431,7 +4431,7 @@ msgid "Unweighted Valid N"
 msgstr "Oviktade giltiga N"
 
 #: src/language/commands/ctables.c:388 src/language/commands/descriptives.c:114
-#: src/language/commands/examine.c:736 src/language/commands/frequencies.c:102
+#: src/language/commands/examine.c:745 src/language/commands/frequencies.c:102
 #: src/language/commands/means-calc.c:450
 #: src/ui/gui/psppire-dialog-action-descriptives.c:46
 #: src/ui/gui/psppire-dialog-action-frequencies.c:45
@@ -5055,7 +5055,7 @@ msgstr "S.f. medel"
 msgid "Std Dev"
 msgstr "Std.avv."
 
-#: src/language/commands/descriptives.c:115 src/language/commands/examine.c:738
+#: src/language/commands/descriptives.c:115 src/language/commands/examine.c:747
 #: src/language/commands/frequencies.c:103
 #: src/language/commands/means-calc.c:451
 #: src/ui/gui/psppire-dialog-action-descriptives.c:47
@@ -5069,7 +5069,7 @@ msgstr "Kurtosis"
 msgid "S.E. Kurt"
 msgstr "S.f. kurt."
 
-#: src/language/commands/descriptives.c:117 src/language/commands/examine.c:738
+#: src/language/commands/descriptives.c:117 src/language/commands/examine.c:747
 #: src/language/commands/frequencies.c:105
 #: src/language/commands/means-calc.c:453
 #: src/ui/gui/psppire-dialog-action-descriptives.c:48
@@ -5106,7 +5106,7 @@ msgid "Names"
 msgstr "Namn"
 
 #: src/language/commands/descriptives.c:602 src/language/commands/glm.c:662
-#: src/language/commands/regression.c:938
+#: src/language/commands/regression.c:945
 msgid "Source"
 msgstr "Källa"
 
@@ -5187,8 +5187,8 @@ msgid "Tukey's Hinges"
 msgstr "Tukey's Hinges"
 
 #: src/language/commands/examine.c:599 src/language/commands/examine.c:672
-#: src/language/commands/examine.c:745 src/language/commands/examine.c:845
-#: src/language/commands/examine.c:924 src/language/commands/mann-whitney.c:200
+#: src/language/commands/examine.c:754 src/language/commands/examine.c:854
+#: src/language/commands/examine.c:933 src/language/commands/mann-whitney.c:200
 #: src/language/commands/median.c:319 src/language/commands/t-test-indep.c:227
 #: src/language/commands/t-test-indep.c:282
 #: src/language/commands/t-test-one-sample.c:87
@@ -5203,7 +5203,7 @@ msgstr "Normalitetstest"
 msgid "Shapiro-Wilk"
 msgstr "Shapiro-Wilk"
 
-#: src/language/commands/examine.c:661 src/language/commands/examine.c:725
+#: src/language/commands/examine.c:661 src/language/commands/examine.c:734
 #: src/ui/gui/psppire-checkbox-treeview.c:73
 msgid "Statistic"
 msgstr "Statistika"
@@ -5211,80 +5211,84 @@ msgstr "Statistika"
 #: src/language/commands/examine.c:663 src/language/commands/factor.c:1973
 #: src/language/commands/glm.c:659 src/language/commands/logistic.c:1086
 #: src/language/commands/oneway.c:907 src/language/commands/oneway.c:1083
-#: src/language/commands/oneway.c:1302 src/language/commands/regression.c:808
-#: src/language/commands/regression.c:936
+#: src/language/commands/oneway.c:1302 src/language/commands/regression.c:811
+#: src/language/commands/regression.c:943
 #: src/language/commands/t-test-indep.c:263
 #: src/language/commands/t-test-paired.c:196
 msgid "Sig."
 msgstr "Sig."
 
-#: src/language/commands/examine.c:724
+#: src/language/commands/examine.c:733
 msgid "Aspect"
 msgstr "Aspekt"
 
-#: src/language/commands/examine.c:725 src/language/commands/oneway.c:982
+#: src/language/commands/examine.c:734 src/language/commands/oneway.c:982
 #: src/language/commands/oneway.c:1169 src/language/commands/oneway.c:1301
-#: src/language/commands/regression.c:804 src/language/commands/roc.c:871
+#: src/language/commands/regression.c:807 src/language/commands/roc.c:871
 msgid "Std. Error"
 msgstr "Std.fel"
 
-#: src/language/commands/examine.c:731 src/language/commands/oneway.c:985
+#: src/language/commands/examine.c:740 src/language/commands/oneway.c:985
 #, c-format
 msgid "%g%% Confidence Interval for Mean"
 msgstr "%g%% konfidensintervall för medel"
 
-#: src/language/commands/examine.c:733 src/language/commands/oneway.c:987
-#: src/language/commands/oneway.c:1308 src/language/commands/regression.c:815
+#: src/language/commands/examine.c:742 src/language/commands/oneway.c:987
+#: src/language/commands/oneway.c:1308 src/language/commands/regression.c:818
 #: src/language/commands/roc.c:878
 msgid "Lower Bound"
 msgstr "Nedre gräns"
 
-#: src/language/commands/examine.c:734 src/language/commands/oneway.c:988
-#: src/language/commands/oneway.c:1309 src/language/commands/regression.c:816
+#: src/language/commands/examine.c:743 src/language/commands/oneway.c:988
+#: src/language/commands/oneway.c:1309 src/language/commands/regression.c:819
 #: src/language/commands/roc.c:879
 msgid "Upper Bound"
 msgstr "Övre gräns"
 
-#: src/language/commands/examine.c:736
+#: src/language/commands/examine.c:745
 msgid "5% Trimmed Mean"
 msgstr "5 % trimmat medel"
 
-#: src/language/commands/examine.c:738
+#: src/language/commands/examine.c:747
 msgid "Interquartile Range"
 msgstr "Interkvartilintervall"
 
-#: src/language/commands/examine.c:820
+#: src/language/commands/examine.c:829
 msgid "Extreme Values"
 msgstr "Extremvärden"
 
-#: src/language/commands/examine.c:827 src/language/commands/list.c:91
+#: src/language/commands/examine.c:836 src/language/commands/list.c:91
 #: src/language/commands/quick-cluster.c:617
 msgid "Case Number"
 msgstr "Fallnummer"
 
-#: src/language/commands/examine.c:831
+#: src/language/commands/examine.c:840
 msgid "Order"
 msgstr "Sortering"
 
 #. TRANSLATORS: This is a noun, not an adjective.
-#: src/language/commands/examine.c:837
+#: src/language/commands/examine.c:846
 msgid "Extreme"
 msgstr "Extrem"
 
-#: src/language/commands/examine.c:838
+#: src/language/commands/examine.c:847
 msgid "Highest"
 msgstr "Högsta"
 
-#: src/language/commands/examine.c:838
+#: src/language/commands/examine.c:847
 msgid "Lowest"
 msgstr "Lägsta"
 
-#: src/language/commands/examine.c:908 src/language/commands/logistic.c:1239
-#: src/language/commands/means.c:695 src/language/commands/reliability.c:487
+#: src/language/commands/examine.c:917 src/language/commands/logistic.c:1239
+#: src/language/commands/means.c:696 src/language/commands/reliability.c:487
 msgid "Case Processing Summary"
 msgstr "Sammanfattning av fallbearbetning"
 
-#: src/language/commands/examine.c:1705
+#: src/language/commands/examine.c:1694
+msgid "CINTERVAL must be lie between 0 and 100, inclusive."
+msgstr "CINTERVAL måste vara ett tal från 0 till och med 100."
+
+#: src/language/commands/examine.c:1720
 #, c-format
 msgid "%s and %s are mutually exclusive."
 msgstr "%s och %s utesluter varandra."
@@ -5545,7 +5549,7 @@ msgid "Unexpected end of file reading %s temporary file."
 msgstr "Oväntat filslut vid läsning av den tillfälliga %s-filen."
 
 #: src/language/commands/frequencies.c:279
-#: src/language/commands/logistic.c:1292
+#: src/language/commands/logistic.c:1289
 #: src/output/charts/plot-hist-cairo.c:122
 msgid "Frequency"
 msgstr "Frekvens"
@@ -5573,14 +5577,14 @@ msgid "Omitting bar chart, which has no values."
 msgstr "Utelämnar stapeldiagram som helt saknar värden."
 
 #: src/language/commands/friedman.c:220
-#: src/language/commands/kruskal-wallis.c:263
+#: src/language/commands/kruskal-wallis.c:259
 #: src/language/commands/mann-whitney.c:182
 #: src/language/commands/wilcoxon.c:229
 msgid "Ranks"
 msgstr "Ranger"
 
 #: src/language/commands/friedman.c:222 src/language/commands/friedman.c:223
-#: src/language/commands/kruskal-wallis.c:267
+#: src/language/commands/kruskal-wallis.c:263
 #: src/language/commands/mann-whitney.c:186
 #: src/language/commands/wilcoxon.c:234
 msgid "Mean Rank"
@@ -5591,7 +5595,7 @@ msgid "Kendall's W"
 msgstr "Kendalls W"
 
 #: src/language/commands/friedman.c:256
-#: src/language/commands/kruskal-wallis.c:314
+#: src/language/commands/kruskal-wallis.c:310
 #: src/language/commands/median.c:353
 msgid "Chi-Square"
 msgstr "Chi-kvadrat"
@@ -5644,12 +5648,12 @@ msgid "Type III Sum Of Squares"
 msgstr "Typ III-kvadratsumma"
 
 #: src/language/commands/glm.c:657 src/language/commands/oneway.c:905
-#: src/language/commands/regression.c:934
+#: src/language/commands/regression.c:941
 msgid "Mean Square"
 msgstr "Medelkvadrat"
 
 #: src/language/commands/glm.c:658 src/language/commands/oneway.c:906
-#: src/language/commands/regression.c:935
+#: src/language/commands/regression.c:942
 #: src/language/commands/t-test-indep.c:262
 msgid "F"
 msgstr "F"
@@ -5666,12 +5670,12 @@ msgstr "Modell"
 msgid "Intercept"
 msgstr "Skärningskoeff."
 
-#: src/language/commands/glm.c:726
+#: src/language/commands/glm.c:724
 msgctxt "statistics"
 msgid "Error"
 msgstr "Fel"
 
-#: src/language/commands/glm.c:743
+#: src/language/commands/glm.c:741
 msgid "Corrected Total"
 msgstr "Korrigerad totalsumma"
 
@@ -5801,36 +5805,36 @@ msgstr "Indataprogrammet innehåller varken %s eller %s."
 msgid "Input program did not create any variables."
 msgstr "Indataprogrammet skapade inga variabler."
 
-#: src/language/commands/inpt-pgm.c:373
+#: src/language/commands/inpt-pgm.c:374
 msgid "REREAD: Column numbers must be positive finite numbers.  Column set to 1."
 msgstr "REREAD: Kolumnnummer måste vara positiva reala tal. Kolumn satt till 1."
 
-#: src/language/commands/jonckheere-terpstra.c:347
+#: src/language/commands/jonckheere-terpstra.c:345
 msgid "Jonckheere-Terpstra Test"
 msgstr "Jonckheere-Terpstra-test"
 
-#: src/language/commands/jonckheere-terpstra.c:354
+#: src/language/commands/jonckheere-terpstra.c:352
 #, c-format
 msgid "Number of levels in %s"
 msgstr "Antal nivåer i %s"
 
-#: src/language/commands/jonckheere-terpstra.c:360
+#: src/language/commands/jonckheere-terpstra.c:358
 msgid "Observed J-T Statistic"
 msgstr "Observerad J-T-statistika"
 
-#: src/language/commands/jonckheere-terpstra.c:361
+#: src/language/commands/jonckheere-terpstra.c:359
 msgid "Mean J-T Statistic"
 msgstr "Medel J-T-statistika"
 
-#: src/language/commands/jonckheere-terpstra.c:362
+#: src/language/commands/jonckheere-terpstra.c:360
 msgid "Std. Deviation of J-T Statistic"
 msgstr "Std.avvikelse av J-T-statistika"
 
-#: src/language/commands/jonckheere-terpstra.c:363
+#: src/language/commands/jonckheere-terpstra.c:361
 msgid "Std. J-T Statistic"
 msgstr "Std. J-T-statistika"
 
-#: src/language/commands/jonckheere-terpstra.c:364
+#: src/language/commands/jonckheere-terpstra.c:362
 #: src/language/commands/ks-one-sample.c:313
 #: src/language/commands/mann-whitney.c:251 src/language/commands/runs.c:328
 #: src/language/commands/wilcoxon.c:273
@@ -5925,7 +5929,7 @@ msgstr "Ursprungligt värde"
 msgid "Variables in the Equation"
 msgstr "Variabler i ekvationen"
 
-#: src/language/commands/logistic.c:1082 src/language/commands/regression.c:804
+#: src/language/commands/logistic.c:1082 src/language/commands/regression.c:807
 msgid "B"
 msgstr "B"
 
@@ -5946,7 +5950,7 @@ msgstr "Exp(B)"
 msgid "%d%% CI for Exp(B)"
 msgstr "%d %% KI för Exp(B)"
 
-#: src/language/commands/logistic.c:1100 src/language/commands/logistic.c:1381
+#: src/language/commands/logistic.c:1100 src/language/commands/logistic.c:1376
 msgid "Step 1"
 msgstr "Steg 1"
 
@@ -5970,7 +5974,7 @@ msgstr "Cox & Snell R-kvadrat"
 msgid "Nagelkerke R Square"
 msgstr "Nagelkerke R-kvadrat"
 
-#: src/language/commands/logistic.c:1217 src/language/commands/logistic.c:1381
+#: src/language/commands/logistic.c:1217 src/language/commands/logistic.c:1376
 msgid "Step"
 msgstr "Steg"
 
@@ -5990,35 +5994,35 @@ msgstr "Saknade fall"
 msgid "Categorical Variables' Codings"
 msgstr "Kategoriska variablers kodningar"
 
-#: src/language/commands/logistic.c:1291
+#: src/language/commands/logistic.c:1288
 msgid "Codings"
 msgstr "Kodningar"
 
-#: src/language/commands/logistic.c:1294
+#: src/language/commands/logistic.c:1291
 msgid "Parameter coding"
 msgstr "Parameterkodning"
 
-#: src/language/commands/logistic.c:1302 src/language/commands/mrsets.c:601
+#: src/language/commands/logistic.c:1299 src/language/commands/mrsets.c:601
 msgid "Categories"
 msgstr "Kategorier"
 
-#: src/language/commands/logistic.c:1373
+#: src/language/commands/logistic.c:1368
 msgid "Classification Table"
 msgstr "Klassifikationstabell"
 
-#: src/language/commands/logistic.c:1377
+#: src/language/commands/logistic.c:1372
 msgid "Predicted"
 msgstr "Förväntade"
 
-#: src/language/commands/logistic.c:1377
+#: src/language/commands/logistic.c:1372
 msgid "Percentage Correct"
 msgstr "Procent korrekt"
 
-#: src/language/commands/logistic.c:1379
+#: src/language/commands/logistic.c:1374
 msgid "Observed"
 msgstr "Observerade"
 
-#: src/language/commands/logistic.c:1379
+#: src/language/commands/logistic.c:1374
 msgid "Overall Percentage"
 msgstr "Totalprocent"
 
@@ -6946,19 +6950,19 @@ msgstr "Harmoniskt medel"
 msgid "Geom. Mean"
 msgstr "Geom. medel"
 
-#: src/language/commands/means.c:703
+#: src/language/commands/means.c:704
 msgid "Included"
 msgstr "Inkluderade"
 
-#: src/language/commands/means.c:705 src/language/commands/reliability.c:495
+#: src/language/commands/means.c:706 src/language/commands/reliability.c:495
 msgid "Excluded"
 msgstr "Exkluderade"
 
-#: src/language/commands/means.c:754
+#: src/language/commands/means.c:755
 msgid "Report"
 msgstr "Rapport"
 
-#: src/language/commands/means.c:837
+#: src/language/commands/means.c:838
 #, c-format
 msgid "The table \"%s\" has no non-empty control variables.  No result for this table will be displayed."
 msgstr "Tabellen ”%s” har inga icke-tomma kontrollvariabler. Inget resultat för denna tabell kommer att visas."
@@ -7191,7 +7195,7 @@ msgstr "Koefficienterna för kontrast %zu summerar inte till noll"
 msgid "ANOVA"
 msgstr "ANOVA"
 
-#: src/language/commands/oneway.c:903 src/language/commands/regression.c:932
+#: src/language/commands/oneway.c:903 src/language/commands/regression.c:939
 msgid "Sum of Squares"
 msgstr "Kvadratsumma"
 
@@ -7244,7 +7248,7 @@ msgstr "Kontrasttester"
 msgid "Value of Contrast"
 msgstr "Värde för kontrast"
 
-#: src/language/commands/oneway.c:1170 src/language/commands/regression.c:807
+#: src/language/commands/oneway.c:1170 src/language/commands/regression.c:810
 #: src/language/commands/t-test-indep.c:266
 #: src/language/commands/t-test-one-sample.c:74
 #: src/language/commands/t-test-paired.c:252
@@ -7534,85 +7538,85 @@ msgstr "REGRESSION med SAVE ignorerar FILTER. Alla fall kommer att behandlas."
 msgid "The dependent variable is equal to the independent variable. The least squares line is therefore Y=X. Standard errors and related statistics may be meaningless."
 msgstr "Den beroende variabeln är samma som den oberoende variabeln. Regressionslinjen enligt minsta kvadratmetoden är därför Y=X. Standardfel och relaterad statistik kan vara intetsägande."
 
-#: src/language/commands/regression.c:683
+#: src/language/commands/regression.c:686
 msgid "No valid data found. This command was skipped."
 msgstr "Inga giltiga data hittades. Kommandot hoppades över."
 
-#: src/language/commands/regression.c:765
+#: src/language/commands/regression.c:768
 #, c-format
 msgid "Model Summary (%s)"
 msgstr "Modellsammanfattning (%s)"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 #: src/ui/gui/psppire-dialog-action-regression.c:42
 msgid "R"
 msgstr "R"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 msgid "R Square"
 msgstr "R-kvadrat"
 
-#: src/language/commands/regression.c:770
+#: src/language/commands/regression.c:773
 msgid "Adjusted R Square"
 msgstr "Justerad R-kvadrat"
 
-#: src/language/commands/regression.c:771
+#: src/language/commands/regression.c:774
 msgid "Std. Error of the Estimate"
 msgstr "Std.fel estimat"
 
-#: src/language/commands/regression.c:797
+#: src/language/commands/regression.c:800
 #, c-format
 msgid "Coefficients (%s)"
 msgstr "Koefficienter (%s)"
 
-#: src/language/commands/regression.c:803
+#: src/language/commands/regression.c:806
 msgid "Unstandardized Coefficients"
 msgstr "Icke-standardiserade koefficienter"
 
-#: src/language/commands/regression.c:806
+#: src/language/commands/regression.c:809
 msgid "Standardized Coefficients"
 msgstr "Standardiserade koefficienter"
 
-#: src/language/commands/regression.c:806
+#: src/language/commands/regression.c:809
 msgid "Beta"
 msgstr "Beta"
 
-#: src/language/commands/regression.c:813
+#: src/language/commands/regression.c:816
 #, c-format
 msgid "%g%% Confidence Interval for B"
 msgstr "%g %% konfidensintervall för B"
 
-#: src/language/commands/regression.c:821
+#: src/language/commands/regression.c:824
 msgid "Collinearity Statistics"
 msgstr "Kolinjäritetsstatistik"
 
-#: src/language/commands/regression.c:822
+#: src/language/commands/regression.c:825
 msgid "Tolerance"
 msgstr "Tolerans"
 
-#: src/language/commands/regression.c:822
+#: src/language/commands/regression.c:825
 msgid "VIF"
 msgstr "VIF"
 
-#: src/language/commands/regression.c:835
+#: src/language/commands/regression.c:838
 msgid "(Constant)"
 msgstr "(Konstant)"
 
-#: src/language/commands/regression.c:928
+#: src/language/commands/regression.c:935
 #, c-format
 msgid "ANOVA (%s)"
 msgstr "ANOVA (%s)"
 
-#: src/language/commands/regression.c:983
+#: src/language/commands/regression.c:990
 #, c-format
 msgid "Coefficient Correlations (%s)"
 msgstr "Koefficientkorrelationer (%s)"
 
-#: src/language/commands/regression.c:990
+#: src/language/commands/regression.c:997
 msgid "Models"
 msgstr "Modeller"
 
-#: src/language/commands/regression.c:998
+#: src/language/commands/regression.c:1005
 msgid "Covariances"
 msgstr "Kovarianser"
 
@@ -8025,6 +8029,10 @@ msgstr "Positiva skillnader"
 #: src/language/commands/sign.c:75 src/language/commands/wilcoxon.c:239
 msgid "Ties"
 msgstr "Lika värden"
+
+#: src/language/commands/sort-cases.c:48
+msgid "SORT CASES may not be used after TEMPORARY."
+msgstr "SORT CASES får inte användas efter TEMPORARY."
 
 #: src/language/commands/sort-criteria.c:90
 #, c-format
@@ -8595,22 +8603,22 @@ msgstr " matchar ingen känd funktion. Kandidater är:"
 msgid "This argument has type '%s' but '%s' is required."
 msgstr "Argumentet har typen ”%s”, men ”%s” krävs."
 
-#: src/language/expressions/parse.c:1333
+#: src/language/expressions/parse.c:1334
 #, c-format
 msgid "No function or vector named %s."
 msgstr "Ingen funktion eller vektor med namnet %s."
 
-#: src/language/expressions/parse.c:1411
+#: src/language/expressions/parse.c:1414
 #, c-format
 msgid "%s is a PSPP extension."
 msgstr "%s är ett PSPP-tillägg."
 
-#: src/language/expressions/parse.c:1415
+#: src/language/expressions/parse.c:1418
 #, c-format
 msgid "%s is not available in this version of PSPP."
 msgstr "%s är inte tillgängligt i den här versionen av PSPP."
 
-#: src/language/expressions/parse.c:1422
+#: src/language/expressions/parse.c:1425
 #, c-format
 msgid "%s may not appear after %s."
 msgstr "%s får inte stå efter %s."
