@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: pspp 2.1.4\n"
 "Report-Msgid-Bugs-To: pspp-dev@gnu.org\n"
 "POT-Creation-Date: 2026-11-29 15:14-0800\n"
-"PO-Revision-Date: 2026-12-01 02:31+0100\n"
+"PO-Revision-Date: 2026-12-02 04:32+0100\n"
 "Last-Translator: Arve Eriksson <arve.eriksson@startmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
 "Language: sv\n"
@@ -1639,7 +1639,7 @@ msgstr "Ignorerar värdeetiketten %zu för lång sträng för variabeln %s med b
 #: src/data/sys-file-reader.c:2638
 #, c-format
 msgid "Long string missing values record says variable %s has %d missing values, but only 1 to 3 missing values are allowed."
-msgstr "Posten med saknade värden för lång sträng anger att variabeln %s har %d saknade värden, men endast 1-3 saknade värden tillåts."
+msgstr "Posten med saknade värden för lång sträng anger att variabeln %s har %d saknade värden, men endast 1–3 saknade värden tillåts."
 
 #: src/data/sys-file-reader.c:2648
 #, c-format
@@ -9874,8 +9874,7 @@ msgstr ""
 "PSPP, ett program för statistisk analys av insamlad data.\n"
 "Användning: %s [FLAGGA]... FIL...\n"
 "\n"
-"Argument till långa flaggor verkställs också för motsvarande\n"
-"korta flaggor.\n"
+"Argument till långa flaggor gäller också för motsvarande korta flaggor.\n"
 "\n"
 "Utdataflaggor:\n"
 "  -o, --output=FIL         skriv utdata till FIL, standardformat från FILens namn\n"
@@ -9884,7 +9883,7 @@ msgstr ""
 "  -O device={terminal|listing}  åsidosätt enhetstyp för föregående -o\n"
 "  -e, --error-file=FIL     lägg till fel, varningar och anmärkningar i FIL\n"
 "  --no-output               inaktivera standarddrivrutinen för utdata\n"
-"  --tabel-look=FIL         använd utdatastil som läses från FIL\n"
+"  --table-look=FIL         använd utdatastil som läses från FIL\n"
 "Utdataformat som stöds: %s\n"
 "\n"
 "Språkflaggor:\n"
@@ -9967,7 +9966,7 @@ msgstr "Importera dina kalkylark direkt med menyn ”Fil | Importera data”."
 
 #: src/ui/gui/main.c:187
 msgid "For an easy way to convert string variables into numerically encoded variables, use \"Automatic Recode\"  which preserves the variable names as labels."
-msgstr "Använd ”Automatisk omkodning\" för att enkelt konvertera strängvariabler till numeriskt kodade variabler. Det bevarar variabelnamnen som etiketter."
+msgstr "Använd ”Automatisk omkodning” för att enkelt konvertera strängvariabler till numeriskt kodade variabler. Det bevarar variabelnamnen som etiketter."
 
 #: src/ui/gui/main.c:188
 msgid "When browsing large data sets, use \"Windows | Split\" to see both ends of the data in the same view."
@@ -9996,7 +9995,7 @@ msgstr "_Nästa tips"
 #: src/ui/gui/main.c:219 src/ui/gui/psppire-data-window.c:1324
 #: src/ui/gui/output-window.ui:82
 msgid "_Close"
-msgstr "St_äng"
+msgstr "_Stäng"
 
 #: src/ui/gui/main.c:235
 msgid "_Show tips at startup"
@@ -10160,7 +10159,7 @@ msgstr "_Data"
 
 #: src/ui/gui/psppire-data-window.c:1228 src/ui/gui/syntax-editor.ui:36
 msgid "_Open"
-msgstr "_Öppna"
+msgstr "Ö_ppna"
 
 #: src/ui/gui/psppire-data-window.c:1231
 msgid "_Import Data..."
@@ -10177,7 +10176,7 @@ msgstr "Spara so_m..."
 
 #: src/ui/gui/psppire-data-window.c:1245
 msgid "_Rename Dataset..."
-msgstr "Dö_p om dataset..."
+msgstr "_Döp om dataset..."
 
 #: src/ui/gui/psppire-data-window.c:1256
 msgid "_Display Data File Information"
@@ -10740,7 +10739,7 @@ msgstr "_Testvariabellista:"
 
 #: src/ui/gui/binomial.ui:160 src/ui/gui/chi-square.ui:281
 msgid "_Get from data"
-msgstr "H_ämta från data"
+msgstr "_Hämta från data"
 
 #: src/ui/gui/binomial.ui:181 src/ui/gui/indep-samples.ui:150
 msgid "_Cut point:"
@@ -10888,7 +10887,7 @@ msgstr "Numeriska _variabler:"
 
 #: src/ui/gui/count.ui:147
 msgid "_Target Variable:"
-msgstr "M_ålvariabel:"
+msgstr "_Målvariabel:"
 
 #: src/ui/gui/count.ui:178
 msgid "Target _Label:"
@@ -11000,7 +10999,7 @@ msgstr "_Nedre:"
 
 #: src/ui/gui/chi-square.ui:337
 msgid "_Upper:"
-msgstr "_Övre:"
+msgstr "Öv_re:"
 
 #: src/ui/gui/chi-square.ui:381
 msgid "Expected Range:"
@@ -11449,7 +11448,7 @@ msgstr "_Grupperingsvariabel:"
 
 #: src/ui/gui/k-independent.ui:63
 msgid "_Upper limit:"
-msgstr "_Övre gräns:"
+msgstr "Ö_vre gräns:"
 
 #: src/ui/gui/k-independent.ui:77
 msgid "_Lower limit:"
@@ -11765,7 +11764,7 @@ msgstr "Min_sta värde"
 
 #: src/ui/gui/rank.ui:615
 msgid "_Largest Value"
-msgstr "St_örsta värde"
+msgstr "Största _värde"
 
 #: src/ui/gui/rank.ui:639
 msgid "Assign rank 1 to:"
@@ -12395,7 +12394,7 @@ msgstr "_t-test för parade prover..."
 
 #: src/ui/gui/data-editor.ui:301
 msgid "One Way _ANOVA..."
-msgstr "Envägs-ANOVA..."
+msgstr "Envägs-_ANOVA..."
 
 #: src/ui/gui/data-editor.ui:306
 msgid "_Univariate Analysis..."
@@ -12531,7 +12530,7 @@ msgstr "_Radera"
 
 #: src/ui/gui/syntax-editor.ui:90
 msgid "_Undo"
-msgstr "_Ångra"
+msgstr "Å_ngra"
 
 #: src/ui/gui/syntax-editor.ui:94
 msgid "_Redo"
