@@ -942,7 +942,10 @@ iterate_factor_matrix (const gsl_matrix *r, gsl_vector *communalities, gsl_matri
     }
 
   gsl_eigen_symmv (ws->r, ws->eval, ws->evec, ws->eigen_ws);
-  gsl_eigen_symmv_sort (ws->eval, ws->evec, GSL_EIGEN_SORT_ABS_DESC);
+  /* Sort by value, not by absolute value: with PAF the diagonal holds
+     communality estimates, so the matrix can have negative eigenvalues,
+     and those must never be chosen as factors. */
+  gsl_eigen_symmv_sort (ws->eval, ws->evec, GSL_EIGEN_SORT_VAL_DESC);
 
   gsl_matrix_view mv = gsl_matrix_submatrix (ws->evec, 0, 0, ws->evec->size1, ws->n_factors);
 
