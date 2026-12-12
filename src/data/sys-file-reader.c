@@ -1498,13 +1498,16 @@ parse_variable_records (struct sfm_reader *r, struct dictionary *dict,
       /* Account for values.
          Skip long string continuation records, if any. */
       size_t n_values = rec->width == 0 ? 1 : DIV_RND_UP (rec->width, 8);
+      rec++;
       for (size_t i = 1; i < n_values; i++)
-        if (i + (rec - var_recs) >= n_var_recs || rec[i].width != -1)
-          {
-            sys_error (r, rec->pos, _("Missing string continuation record."));
-            return false;
-          }
-      rec += n_values;
+        {
+          if (rec - var_recs >= n_var_recs || rec->width != -1)
+            {
+              sys_warn (r, rec->pos, _("Missing string continuation record."));
+              break;
+            }
+          rec++;
+        }
     }
 
   return true;

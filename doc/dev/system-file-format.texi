@@ -319,15 +319,21 @@ length.  Set to zeros.
 
 There must be one variable record for each numeric variable and each
 string variable with width 8 bytes or less.  String variables wider
-than 8 bytes have one variable record for each 8 bytes, rounding up.
-The first variable record for a long string specifies the variable's
-correct dictionary information.  Subsequent variable records for a
-long string are filled with dummy information: a type of -1, no
-variable label or missing values, print and write formats that are
-ignored, and an empty string as name.  A few system files have been
-encountered that include a variable label on dummy variable records,
-so readers should take care to parse dummy variable records in the
-same way as other variable records.
+than 8 bytes have one variable record for each 8 bytes, rounding
+up. The first variable record for a long string specifies the
+variable's correct dictionary information.  Subsequent "continuation"
+variable records for a long string are filled with dummy information:
+a type of -1, no variable label or missing values, print and write
+formats that are ignored, and an empty string as name.
+
+A few system files omit the continuation records entirely.  These are
+reportedly produced by SPSS Modeler but lack a distinctive product
+identification string.  The observed files report version number
+25.0.0.
+
+A few system files have been encountered that include a variable label
+on dummy variable records, so readers should take care to parse dummy
+variable records in the same way as other variable records.
 
 @anchor{Dictionary Index}
 The @dfn{dictionary index} of a variable is a 1-based offset in the set of
