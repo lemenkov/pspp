@@ -1780,5 +1780,3 @@ The number of bytes in this data block, as stored compressed in this
 system file.
 @end table
 @end table
-
-@setfilename ignored

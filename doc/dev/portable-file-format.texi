@@ -496,4 +496,3 @@ beginning of a data element.
 Data elements are output in the same order as the variable records
 describing them.  String variables are output as string fields, and
 numeric variables are output as floating-point fields.
-@setfilename ignored
