@@ -54,11 +54,9 @@ generate_syntax (const PsppireDialogAction *act)
   int i;
   for (i = 0; i < n_KIDS; ++i)
     {
-      g_string_append (string, "\n\t");
-
       if (gtk_toggle_button_get_active (GTK_TOGGLE_BUTTON (kid->checkbutton[i])))
         {
-          g_string_append_printf (string, "/%s = ", keyword[i]);
+          g_string_append_printf (string, "\n\t/%s = ", keyword[i]);
           psppire_var_view_append_names (PSPPIRE_VAR_VIEW (kid->vars_treeview),
                                          0, string);
 
