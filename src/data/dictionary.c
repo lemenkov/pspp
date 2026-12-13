@@ -937,6 +937,7 @@ dict_reorder_var (struct dictionary *d, struct variable *v, size_t new_index)
 
   unindex_vars (d, MIN (old_index, new_index), MAX (old_index, new_index) + 1);
   move_element (d->vars, d->n_vars, sizeof *d->vars, old_index, new_index);
+  invalidate_proto (d);
   reindex_vars (d, MIN (old_index, new_index), MAX (old_index, new_index) + 1, false);
 
   if (d->callbacks && d->callbacks->var_moved)
@@ -980,10 +981,10 @@ dict_reorder_vars (struct dictionary *d,
   /* Replace old vardicts by new ones. */
   free (d->vars);
   d->vars = new_var;
+  invalidate_proto (d);
 
   hmap_clear (&d->name_map);
   reindex_vars (d, 0, d->n_vars, false);
-  invalidate_proto (d);
 }
 
 /* Changes the name of variable V that is currently in dictionary D to
