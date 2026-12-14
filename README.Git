@@ -82,10 +82,6 @@ Building from git on Mac OS
 
 You can build on MacOS in the brew environment. Install all
 required packages to resolve library dependencies and autotools.
-In brew the gettext automake macros are not found by default. Run
-
-ACLOCAL_PATH=`brew --prefix`/Cellar/gettext/0.25/share/gettext/m4 make -f Smake
-
 The brew system provides the libraries and header files in a separate
 location from the MacOS system libraries. The typical locations are
 
@@ -112,8 +108,8 @@ Then you can build with the following commands:
     cd ../build
     ../pspp/configure --prefix=/Users/USER/mypspp/install \
       --without-perl-module \
-      LDFLAGS='-L/opt/homebrew/lib -L/opt/homebrew/Cellar/libiconv/1.18/lib'\
-      CPPFLAGS='-I/opt/homebrew/include -I/opt/homebrew/Cellar/libiconv/1.18/include'\
+      LDFLAGS='-L/opt/homebrew/lib -L/opt/homebrew/Cellar/libiconv/1.19/lib'\
+      CPPFLAGS='-I/opt/homebrew/include -I/opt/homebrew/Cellar/libiconv/1.19/include'\
       CFLAGS='-g -O0'
     make
     make install
